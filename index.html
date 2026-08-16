@@ -735,55 +735,53 @@
             }
         }
 
-        // Handle RSVP Form Submission
-        function handleRsvpSubmit(event) {
-            event.preventDefault();
+// 在 <script> 標籤頂部加入您的 Google Web App URL
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/library/d/18W5NehCRhXf5p9-H7WJFYKNayCyyoUkRDEbssHUo0r6T4o4G9XkUnzAc/2";
 
-            const name = document.getElementById('guestName').value.trim();
-            const side = document.getElementById('guestSide').value;
-            const attending = document.getElementById('attending').value;
-            const adult = attending === '出席' ? parseInt(document.getElementById('adultCount').value) || 1 : 0;
-            const child = attending === '出席' ? parseInt(document.getElementById('childCount').value) || 0 : 0;
-            const babyChair = attending === '出席' ? parseInt(document.getElementById('babyChair').value) || 0 : 0;
-            const veg = attending === '出席' ? parseInt(document.getElementById('vegCount').value) || 0 : 0;
-            const dietaryNote = document.getElementById('dietaryNote').value.trim();
-            const phone = document.getElementById('contactPhone').value.trim();
-            const email = document.getElementById('contactEmail').value.trim();
-            const blessing = document.getElementById('blessingMsg').value.trim();
+function handleRsvpSubmit(event) {
+    event.preventDefault();
 
-            const newEntry = {
-                id: Date.now().toString(),
-                name,
-                side,
-                attending,
-                adult,
-                child,
-                veg,
-                babyChair,
-                phone,
-                email,
-                dietaryNote,
-                blessing,
-                timestamp: new Date().toISOString()
-            };
+    const name = document.getElementById('guestName').value.trim();
+    const side = document.getElementById('guestSide').value;
+    const attending = document.getElementById('attending').value;
+    const adult = attending === '出席' ? parseInt(document.getElementById('adultCount').value) || 1 : 0;
+    const child = attending === '出席' ? parseInt(document.getElementById('childCount').value) || 0 : 0;
+    const babyChair = attending === '出席' ? parseInt(document.getElementById('babyChair').value) || 0 : 0;
+    const veg = attending === '出席' ? parseInt(document.getElementById('vegCount').value) || 0 : 0;
+    const dietaryNote = document.getElementById('dietaryNote').value.trim();
+    const phone = document.getElementById('contactPhone').value.trim();
+    const email = document.getElementById('contactEmail').value.trim();
+    const blessing = document.getElementById('blessingMsg').value.trim();
 
-            rsvpList.unshift(newEntry);
-            saveRsvps();
+    const payload = { name, side, attending, adult, child, babyChair, veg, dietaryNote, phone, email, blessing };
 
-            // Reset Form
-            document.getElementById('rsvpForm').reset();
-            toggleAttendeeCounts();
+    // 送出至 Google Sheets
+    if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL !== "https://script.google.com/macros/library/d/18W5NehCRhXf5p9-H7WJFYKNayCyyoUkRDEbssHUo0r6T4o4G9XkUnzAc/2") {
+        fetch(GOOGLE_SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        }).catch(err => console.error('Error:', err));
+    }
 
-            // Show Success Modal
-            const modalText = attending === '出席' 
-                ? `感謝 ${name} 的回覆！已成功記錄 ${adult} 位大人，期待 2027/02/20 婚禮與您相見！`
-                : `感謝 ${name} 的回覆與祝福！雖然本次無法親臨現場，您的祝褔我們收到了！`;
-            
-            document.getElementById('successModalText').innerText = modalText;
-            document.getElementById('successModal').classList.remove('hidden');
+    // 保留本地儲存與成功彈窗顯示
+    const newEntry = { id: Date.now().toString(), ...payload, timestamp: new Date().toISOString() };
+    rsvpList.unshift(newEntry);
+    saveRsvps();
 
-            showToast("出席回覆已成功送出！");
-        }
+    document.getElementById('rsvpForm').reset();
+    toggleAttendeeCounts();
+
+    const modalText = attending === '出席' 
+        ? `感謝 ${name} 的回覆！已成功記錄 ${adult} 位大人，期待 2027/02/20 婚禮與您相見！`
+        : `感謝 ${name} 的回覆與祝福！雖然本次無法親臨現場，您的祝褔我們收到了！`;
+    
+    document.getElementById('successModalText').innerText = modalText;
+    document.getElementById('successModal').classList.remove('hidden');
+
+    showToast("出席回覆已成功送出！");
+}
 
         function closeSuccessModal() {
             document.getElementById('successModal').classList.add('hidden');
