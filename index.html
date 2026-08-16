@@ -1,1042 +1,1026 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="zh-HK" class="scroll-smooth">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2575.7">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sophia & Kaiho 婚禮請柬 | Wedding Invitation & RSVP</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Noto+Serif+TC:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        rosewood: '#8B263E',
+                        burgundy: '#6B1D2F',
+                        champagne: '#D4AF37',
+                        softrose: '#FDF7F7',
+                        blush: '#F8EBEB',
+                        sage: '#7C9082',
+                        darkwarm: '#2A2421',
+                        goldaccent: '#C5A059',
+                        pearl: '#FAF8F5'
+                    },
+                    fontFamily: {
+                        serif: ['"Noto Serif TC"', 'serif'],
+                        heading: ['"Playfair Display"', '"Cinzel"', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        cinzel: ['Cinzel', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .font-cinzel { font-family: 'Cinzel', serif; }
+        .font-playfair { font-family: 'Playfair Display', serif; }
+        .bg-glass {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 12, 12, 0.45), rgba(20, 10, 15, 0.55)), url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .gold-border {
+            border: 1px solid rgba(212, 175, 55, 0.4);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #c5a059;
+            border-radius: 4px;
+        }
+    </style>
 </head>
-<body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="zh-HK" class="scroll-smooth"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Sophia &amp; Kaiho 婚禮請柬 | Wedding Invitation &amp; RSVP&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Tailwind CSS CDN --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- FontAwesome Icons --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Google Fonts --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&amp;family=Noto+Serif+TC:wght@300;400;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tailwind.config = {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>theme: {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>extend: {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>colors: {</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>rosewood: '#8B263E',</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>burgundy: '#6B1D2F',</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>champagne: '#D4AF37',</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>softrose: '#FDF7F7',</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>blush: '#F8EBEB',</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>sage: '#7C9082',</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>darkwarm: '#2A2421',</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>goldaccent: '#C5A059',</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>pearl: '#FAF8F5'</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>},</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>fontFamily: {</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>serif: ['"Noto Serif TC"', 'serif'],</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>heading: ['"Playfair Display"', '"Cinzel"', 'serif'],</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>sans: ['Inter', 'sans-serif'],</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>cinzel: ['Cinzel', 'serif']</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.font-cinzel { font-family: 'Cinzel', serif; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.font-playfair { font-family: 'Playfair Display', serif; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.bg-glass {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(255, 255, 255, 0.92);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>backdrop-filter: blur(12px);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>-webkit-backdrop-filter: blur(12px);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.hero-bg {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background-image: linear-gradient(rgba(15, 12, 12, 0.45), rgba(20, 10, 15, 0.55)), url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&amp;fit=crop&amp;w=1920&amp;q=80');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background-size: cover;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background-position: center;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.gold-border {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid rgba(212, 175, 55, 0.4);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.custom-scrollbar::-webkit-scrollbar {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>width: 6px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>height: 6px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.custom-scrollbar::-webkit-scrollbar-track {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #f1f1f1;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.custom-scrollbar::-webkit-scrollbar-thumb {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #c5a059;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body class="bg-pearl text-darkwarm font-serif antialiased selection:bg-blush selection:text-rosewood"&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;nav class="fixed top-0 left-0 right-0 z-40 bg-glass border-b border-rose-100/80 shadow-sm transition-all duration-300"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#hero" class="font-cinzel text-xl md:text-2xl font-bold tracking-widest text-rosewood hover:opacity-80 transition flex items-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;i class="fa-solid fa-heart text-amber-500 text-sm"&gt;&lt;/i&gt; S &amp; K</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="hidden lg:flex space-x-6 text-sm tracking-wider text-gray-700 font-medium"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#story" class="hover:text-rosewood transition"&gt;我們的故事&lt;/a&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#schedule" class="hover:text-rosewood transition"&gt;流程時間&lt;/a&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#location" class="hover:text-rosewood transition"&gt;地點交通&lt;/a&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#dresscode" class="hover:text-rosewood transition"&gt;服裝風格&lt;/a&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#faq" class="hover:text-rosewood transition"&gt;常見問題&lt;/a&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#rsvp" class="hover:text-rosewood transition font-bold text-rosewood"&gt;出席回覆&lt;/a&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex items-center space-x-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="shareOnWhatsApp()" class="bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-1.5 rounded-full text-xs md:text-sm font-medium shadow transition flex items-center gap-1.5" title="以 WhatsApp 分享請柬"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-brands fa-whatsapp text-base"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="hidden sm:inline"&gt;WhatsApp 分享&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#rsvp" class="bg-rosewood hover:bg-rose-800 text-white px-3.5 py-1.5 rounded-full text-xs md:text-sm font-medium shadow-md transition transform hover:-translate-y-0.5 flex items-center gap-1.5"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-pen-to-square"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span&gt;出席回覆&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/a&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="openAdminModal()" title="新人管理後台" class="p-2 text-amber-700 hover:text-rosewood hover:bg-amber-50 rounded-full transition relative group" id="adminBtn"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-chart-pie text-base"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="absolute -bottom-8 right-0 bg-gray-800 text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition whitespace-nowrap"&gt;新人後台&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/nav&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="hero" class="relative min-h-screen flex items-center justify-center hero-bg text-white px-4 pt-20 pb-12"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="text-center max-w-3xl mx-auto py-10 px-6 sm:px-10 rounded-3xl backdrop-blur-md bg-black/30 border border-white/20 shadow-2xl"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="font-cinzel text-xs sm:text-sm tracking-[0.3em] uppercase text-amber-300 block mb-3 font-semibold"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>— WE ARE GETTING MARRIED —</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h1 class="font-playfair text-4xl sm:text-6xl md:text-7xl font-bold tracking-wide my-4 text-white drop-shadow-lg"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Sophia &lt;span class="font-serif text-3xl sm:text-5xl text-amber-200 font-normal"&gt;&amp;amp;&lt;/span&gt; Kaiho</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h1&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-base sm:text-lg md:text-xl font-light tracking-widest text-rose-100 my-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>誠摯邀請您見證我們的幸福時刻，與我們共享喜樂</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="w-20 h-0.5 bg-amber-400/80 mx-auto my-6"&gt;&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-base sm:text-lg font-medium tracking-wider mb-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;i class="fa-regular fa-calendar-check text-amber-300 mr-2"&gt;&lt;/i&gt;2027 年 2 月 20 日（星期六）上午 10:00</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-xs sm:text-sm text-gray-200 mb-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;i class="fa-solid fa-location-dot text-amber-300 mr-1.5"&gt;&lt;/i&gt;The White Barn HK (香港錦田水尾村 351 號)</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Countdown Timer --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid grid-cols-4 gap-2 sm:gap-4 max-w-md mx-auto mb-10 text-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-black/40 backdrop-blur-md rounded-2xl p-3 border border-amber-300/30"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span id="count-days" class="font-cinzel text-2xl sm:text-4xl font-bold text-amber-200 block"&gt;00&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="text-[10px] sm:text-xs text-gray-200 uppercase tracking-widest"&gt;天 Days&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-black/40 backdrop-blur-md rounded-2xl p-3 border border-amber-300/30"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span id="count-hours" class="font-cinzel text-2xl sm:text-4xl font-bold text-amber-200 block"&gt;00&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="text-[10px] sm:text-xs text-gray-200 uppercase tracking-widest"&gt;時 Hours&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-black/40 backdrop-blur-md rounded-2xl p-3 border border-amber-300/30"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span id="count-mins" class="font-cinzel text-2xl sm:text-4xl font-bold text-amber-200 block"&gt;00&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="text-[10px] sm:text-xs text-gray-200 uppercase tracking-widest"&gt;分 Mins&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-black/40 backdrop-blur-md rounded-2xl p-3 border border-amber-300/30"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span id="count-secs" class="font-cinzel text-2xl sm:text-4xl font-bold text-amber-200 block"&gt;00&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="text-[10px] sm:text-xs text-gray-200 uppercase tracking-widest"&gt;秒 Secs&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex flex-col sm:flex-row justify-center gap-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#rsvp" class="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-950 font-bold px-8 py-3.5 rounded-full shadow-lg transition transform hover:scale-105 flex items-center justify-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-heart text-rosewood"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span&gt;填寫出席回覆 (RSVP)&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/a&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="addToCalendar()" class="bg-white/20 hover:bg-white/30 border border-white/40 text-white font-medium px-6 py-3.5 rounded-full backdrop-blur-md transition flex items-center justify-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-regular fa-calendar-plus"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span&gt;加入 Google 行事曆&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="story" class="py-20 px-4 max-w-5xl mx-auto"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="text-center mb-14"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="font-cinzel text-xs tracking-widest uppercase text-rosewood block mb-1"&gt;OUR STORY&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2 class="text-3xl md:text-4xl font-bold text-darkwarm"&gt;我們的故事&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="w-12 h-0.5 bg-rosewood mx-auto mt-3"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid md:grid-cols-2 gap-10 items-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="relative group"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="absolute -top-3 -left-3 w-full h-full border-2 border-champagne rounded-2xl -z-10 group-hover:top-0 group-hover:left-0 transition-all duration-300"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Couple Portrait" class="rounded-2xl shadow-xl w-full h-[420px] object-cover"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="space-y-4 text-gray-700 leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-xs font-semibold uppercase tracking-wider text-amber-700 bg-amber-50 px-3 py-1 rounded-full border border-amber-200"&gt;Starting Our Journey Together&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 class="font-playfair text-2xl md:text-3xl font-bold text-rosewood"&gt;相識於微時，同相守至餘生&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>我們的緣分，始於微時。從小學頒獎禮上那次匆匆的初次相遇，到同為小學、中學甚至大學的同窗歲月，上天彷彿早就在我們的人生故事裡悄悄埋下了伏線。</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>在中學的校園電視台裡，我們因為共同的熱情而走近、變得無話不談。陪伴著彼此走過青春歲月的起起跌跌，我們由摯友牽手成為戀人。這些年來，我們攜手走過無數風景，在不同的國家留下歡笑與足跡。</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>漫長歲月裡，我們是彼此成長的見證者，也是最堅定的陪伴者。今天，我們帶著這份歷久彌新的默契與愛意，決定攜手踏入人生全新的章節。</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="p-5 bg-blush/60 rounded-2xl border-l-4 border-rosewood italic text-rosewood font-serif mt-6 shadow-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>「從同窗到伴侶，漫漫歲月，感謝身邊一直是你。」</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="schedule" class="py-20 bg-blush/30 border-y border-rose-100/80"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-4xl mx-auto px-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center mb-14"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="font-cinzel text-xs tracking-widest uppercase text-rosewood block mb-1"&gt;PROGRAM SCHEDULE&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl md:text-4xl font-bold text-darkwarm"&gt;婚禮當天流程&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-12 h-0.5 bg-rosewood mx-auto mt-3"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="relative border-l-2 border-rosewood/30 ml-4 md:ml-32 space-y-10 pl-6 md:pl-10"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Timeline Item 1 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="relative group"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute -left-[31px] md:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-rosewood border-4 border-white shadow-md"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-col md:flex-row md:items-center justify-between mb-1"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="font-cinzel font-bold text-rosewood text-xl"&gt;10:00&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs bg-rose-100 text-rosewood px-3 py-1 rounded-full font-medium w-fit mt-1 md:mt-0"&gt;接待處 / 迎賓區&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-xl font-bold text-darkwarm"&gt;賓客簽到與迎賓&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-gray-600 text-sm mt-1"&gt;賓客蒞臨簽到，享用精緻迎賓飲品與小餐點，於戶外草坪及特設背板前合照留念。&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Timeline Item 2 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="relative group"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute -left-[31px] md:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-rosewood border-4 border-white shadow-md"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-col md:flex-row md:items-center justify-between mb-1"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="font-cinzel font-bold text-rosewood text-xl"&gt;11:00&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs bg-rose-100 text-rosewood px-3 py-1 rounded-full font-medium w-fit mt-1 md:mt-0"&gt;戶外草地證婚區&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-xl font-bold text-darkwarm"&gt;戶外草地證婚儀式&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-gray-600 text-sm mt-1"&gt;在蔚藍天空與綠意草坪的見證下，新人宣讀誓言、交換戒指，並接受親友的熱烈祝福。&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Timeline Item 3 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="relative group"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute -left-[31px] md:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-rosewood border-4 border-white shadow-md"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-col md:flex-row md:items-center justify-between mb-1"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="font-cinzel font-bold text-rosewood text-xl"&gt;12:30&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs bg-amber-100 text-amber-800 px-3 py-1 rounded-full font-medium w-fit mt-1 md:mt-0 flex items-center gap-1"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fa-solid fa-utensils text-xs"&gt;&lt;/i&gt; 自助餐午宴 (Buffet)</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-xl font-bold text-darkwarm"&gt;婚禮午宴 (Buffet 美饌宴席)&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-gray-600 text-sm mt-1"&gt;午宴將以&lt;strong&gt;自助餐 (Buffet) 形式&lt;/strong&gt;進行，提供多元化美饌與精緻甜點，讓大家可以在輕鬆歡樂的氛圍下自由交談與享用美食。&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="location" class="py-20 px-4 max-w-5xl mx-auto"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="text-center mb-14"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="font-cinzel text-xs tracking-widest uppercase text-rosewood block mb-1"&gt;LOCATION &amp;amp; TRANSPORT&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2 class="text-3xl md:text-4xl font-bold text-darkwarm"&gt;地點與交通指引&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="w-12 h-0.5 bg-rosewood mx-auto mt-3"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid lg:grid-cols-3 gap-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Venue Card --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lg:col-span-1 bg-white p-7 rounded-3xl border border-rose-100 shadow-lg flex flex-col justify-between"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center justify-between mb-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="w-14 h-14 rounded-2xl bg-rose-50 text-rosewood flex items-center justify-center text-2xl shadow-inner"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fa-solid fa-warehouse text-amber-600"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs px-3 py-1 rounded-full font-semibold flex items-center gap-1"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fa-solid fa-paw"&gt;&lt;/i&gt; 寵物友善場地</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-2xl font-bold text-darkwarm mb-1"&gt;The White Barn HK&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-rosewood font-medium text-sm mb-4"&gt;戶外草坪與戶外純白大木屋宴會廳&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-gray-600 text-sm leading-relaxed mb-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-location-dot text-rosewood mr-2"&gt;&lt;/i&gt;香港新界錦田水尾村 351 號</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;hr class="my-4 border-rose-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs text-gray-500 leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>* 請跟隨沿途婚禮指示牌進入場地，大門設有接待處引導賓客入座。歡迎攜帶寵物入場！</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mt-6 pt-4 border-t border-gray-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="https://maps.google.com/?q=The+White+Barn+HK" target="_blank" rel="noopener noreferrer" class="w-full bg-rosewood hover:bg-rose-800 text-white text-center py-3 rounded-2xl font-medium shadow transition flex items-center justify-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-map-location-dot"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;開啟 Google 地圖導航&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/a&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Transport Details --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lg:col-span-2 space-y-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Google Maps Embedded Preview --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-full h-48 rounded-2xl overflow-hidden border border-rose-100 shadow-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;iframe<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                        </span>title="The White Barn HK Google Map"</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3688.136280808003!2d114.0543789!3d22.442654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f70040c83b29%3A0xbcacbfd34655041c!2sThe%20White%20Barn%20HK!5e0!3m2!1szh-TW!2shk!4v1700000000000!5m2!1szh-TW!2shk"<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                        </span>width="100%"<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                        </span>height="100%"<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                        </span>style="border:0;"<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                        </span>allowfullscreen=""<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                        </span>loading="lazy"<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                        </span>referrerpolicy="no-referrer-when-downgrade"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/iframe&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white p-6 rounded-2xl border border-rose-100 shadow-sm flex items-start space-x-4 hover:shadow-md transition"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="p-3 bg-rose-50 text-rosewood rounded-xl shrink-0 text-xl"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-train-subway"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="font-bold text-lg text-darkwarm mb-1"&gt;港鐵 / 接駁小巴搭乘指引&lt;/h4&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-600 text-sm leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>乘搭港鐵屯馬綫至&lt;strong&gt;錦上路站 (Kam Sheung Road Station) C 出口&lt;/strong&gt;，可轉乘綠色專線小巴 &lt;strong&gt;601 號&lt;/strong&gt; 或搭乘計程車/的士（車程約 5–8 分鐘）直達 The White Barn HK。</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white p-6 rounded-2xl border border-rose-100 shadow-sm flex items-start space-x-4 hover:shadow-md transition"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="p-3 bg-rose-50 text-rosewood rounded-xl shrink-0 text-xl"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-square-parking"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="font-bold text-lg text-darkwarm mb-1"&gt;自駕泊車安排&lt;/h4&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-600 text-sm leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>場內設有賓客專屬免費停車位（數量有限，請提前於 RSVP Form 註明），場外水尾村亦設有公共停車場。</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="dresscode" class="py-20 bg-blush/20"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-4xl mx-auto px-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center mb-12"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="font-cinzel text-xs tracking-widest uppercase text-rosewood block mb-1"&gt;DRESS CODE &amp;amp; FAQ&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl md:text-4xl font-bold text-darkwarm mb-3"&gt;服裝風格與注意事項&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-gray-600 text-sm"&gt;我們期待您穿著舒適優雅的服裝，一同拍攝溫馨美好的合照！&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Lawn &amp; Attire Notice Banner --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-5 mb-8 max-w-2xl mx-auto flex items-start space-x-3.5 shadow-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-amber-600 text-2xl shrink-0 mt-0.5"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-seedling"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-xs sm:text-sm text-gray-700 leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="font-bold text-amber-900 text-sm mb-1"&gt;草地場地鞋款、服裝與毛孩入場建議&lt;/h4&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="mb-1.5"&gt;由於證婚儀式將於&lt;strong&gt;戶外草地&lt;/strong&gt;舉行，為讓您能自在舒適地走動：&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="list-disc list-inside space-y-1 text-gray-600"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;鞋款建議：&lt;/strong&gt;建議女士選擇&lt;strong&gt;粗跟鞋、楔型鞋 (Wedges) 或時尚平底鞋&lt;/strong&gt;，避免穿著超細高跟鞋以防陷入草地泥土中。&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;午宴形式：&lt;/strong&gt;婚禮午宴將以&lt;strong&gt;自助餐 (Buffet) 形式&lt;/strong&gt;進行，穿著舒適輕便的半正式 (Semi-formal / Smart Casual) 禮服最為合適！&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;寵物友善：&lt;/strong&gt;🐾 &lt;strong&gt;非常歡迎攜帶寵物/毛孩進場！&lt;/strong&gt;場地為寵物友善環境，歡迎帶同愛寵前來一同分享喜悅與拍照留念。&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Color Palette --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-white p-8 rounded-3xl border border-rose-100 shadow-md mb-12 text-center max-w-2xl mx-auto"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 class="text-lg font-bold text-rosewood mb-4"&gt;建議服裝色系 Recommended Palette&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex justify-center items-center space-x-4 sm:space-x-8 my-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="w-12 h-12 rounded-full bg-[#8B263E] mx-auto shadow border-2 border-white"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs text-gray-600 mt-2 block"&gt;玫瑰紅&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="w-12 h-12 rounded-full bg-[#D4AF37] mx-auto shadow border-2 border-white"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs text-gray-600 mt-2 block"&gt;香檳金&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="w-12 h-12 rounded-full bg-[#7C9082] mx-auto shadow border-2 border-white"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs text-gray-600 mt-2 block"&gt;鼠尾草綠&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="w-12 h-12 rounded-full bg-[#F4E3E3] mx-auto shadow border-2 border-gray-200"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs text-gray-600 mt-2 block"&gt;裸粉色&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xs text-gray-500 mt-2"&gt;著裝風格：半正式 / 便服正裝 (Semi-formal / Smart Casual)&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- FAQ Accordion --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="faq" class="space-y-4 max-w-3xl mx-auto"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white rounded-2xl border border-rose-100 p-5 shadow-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="toggleFaq(1)" class="w-full flex justify-between items-center text-left font-bold text-darkwarm hover:text-rosewood transition"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;&lt;i class="fa-regular fa-circle-question text-rosewood mr-2"&gt;&lt;/i&gt;回覆截止日期是什麼時候？&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i id="faq-icon-1" class="fa-solid fa-chevron-down text-gray-400 transition-transform"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="faq-ans-1" class="hidden mt-3 pt-3 border-t border-gray-100 text-sm text-gray-600 leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>請於 &lt;strong&gt;2027 年 1 月 15 日前&lt;/strong&gt; 透過本網站填寫 RSVP 回覆，方便我們統計人數與安排自助餐座位及餐點。</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white rounded-2xl border border-rose-100 p-5 shadow-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="toggleFaq(2)" class="w-full flex justify-between items-center text-left font-bold text-darkwarm hover:text-rosewood transition"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;&lt;i class="fa-regular fa-circle-question text-rosewood mr-2"&gt;&lt;/i&gt;午宴形式與素食 / 特殊飲食安排？&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i id="faq-icon-2" class="fa-solid fa-chevron-down text-gray-400 transition-transform"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="faq-ans-2" class="hidden mt-3 pt-3 border-t border-gray-100 text-sm text-gray-600 leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>當天午宴為&lt;strong&gt;自助餐 (Buffet) 形式&lt;/strong&gt;。自助餐區將備有各式素食菜式；如有嚴重過敏（如花生/海鮮）等特殊需求，請於 RSVP 表格中註明，我們將安排專屬餐點。</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white rounded-2xl border border-rose-100 p-5 shadow-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="toggleFaq(3)" class="w-full flex justify-between items-center text-left font-bold text-darkwarm hover:text-rosewood transition"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;&lt;i class="fa-regular fa-circle-question text-rosewood mr-2"&gt;&lt;/i&gt;可以帶小朋友或嬰兒同往嗎？&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i id="faq-icon-3" class="fa-solid fa-chevron-down text-gray-400 transition-transform"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="faq-ans-3" class="hidden mt-3 pt-3 border-t border-gray-100 text-sm text-gray-600 leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>非常歡迎！表格中有選項可勾選需要的「兒童座椅」與兒童人數，我們將預先備妥。草地場地也非常適合小朋友同樂！</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white rounded-2xl border border-rose-100 p-5 shadow-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="toggleFaq(4)" class="w-full flex justify-between items-center text-left font-bold text-darkwarm hover:text-rosewood transition"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;&lt;i class="fa-solid fa-paw text-rosewood mr-2"&gt;&lt;/i&gt;可以帶同寵物（毛孩）出席嗎？&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i id="faq-icon-4" class="fa-solid fa-chevron-down text-gray-400 transition-transform"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="faq-ans-4" class="hidden mt-3 pt-3 border-t border-gray-100 text-sm text-gray-600 leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>非常歡迎！The White Barn HK 為寵物友善場地 (Pet-Friendly)，歡迎帶著您的毛孩一同蒞臨戶外草坪與我們共享歡樂時刻並拍照留念！</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="rsvp" class="py-20 px-4 max-w-3xl mx-auto"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-white p-6 sm:p-10 rounded-3xl border gold-border shadow-2xl relative"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center mb-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="font-cinzel text-xs tracking-widest uppercase text-amber-600 block mb-1"&gt;R S V P&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl font-bold text-darkwarm"&gt;出席回覆登記&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xs text-gray-500 mt-2"&gt;請於 2027 年 1 月 15 日前回覆，方便我們準備座位與宴席&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;form id="rsvpForm" onsubmit="handleRsvpSubmit(event)" class="space-y-6"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label class="block text-sm font-semibold text-gray-700 mb-1"&gt;您的姓名 Name &lt;span class="text-rose-600"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="text" id="guestName" required placeholder="例如：張小明 / Alex Cheung" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-rosewood focus:border-rosewood outline-none transition text-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid sm:grid-cols-2 gap-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="block text-sm font-semibold text-gray-700 mb-1"&gt;您的身分 / 關係 &lt;span class="text-rose-600"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;select id="guestSide" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-rosewood focus:border-rosewood outline-none transition text-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="新郎親友"&gt;新郎親友 (Groom's Side)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="新娘親友"&gt;新娘親友 (Bride's Side)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="共同好友"&gt;共同好友 (Mutual Friends)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="長輩公司/貴賓"&gt;長輩公司 / 貴賓 (VIP)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/select&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="block text-sm font-semibold text-gray-700 mb-1"&gt;是否出席？ &lt;span class="text-rose-600"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;select id="attending" required onchange="toggleAttendeeCounts()" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-rosewood focus:border-rosewood outline-none transition text-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="出席"&gt;🎉 欣然出席 (Will Attend)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="不便出席"&gt;祝福滿滿，不便出席 (Regretfully Decline)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="尚不確定"&gt;尚不確定 (Not Sure Yet)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/select&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Attending details container --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="attendingDetails" class="space-y-4 p-4 bg-blush/40 rounded-2xl border border-rose-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-2 sm:grid-cols-3 gap-3"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-gray-700 mb-1"&gt;大人人數&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="number" id="adultCount" min="1" max="10" value="1" class="w-full px-3 py-2.5 rounded-lg border border-gray-300 text-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-gray-700 mb-1"&gt;小孩人數 (不佔位)&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="number" id="childCount" min="0" max="5" value="0" class="w-full px-3 py-2.5 rounded-lg border border-gray-300 text-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-gray-700 mb-1"&gt;嬰兒座椅需求&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="number" id="babyChair" min="0" max="5" value="0" class="w-full px-3 py-2.5 rounded-lg border border-gray-300 text-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid sm:grid-cols-2 gap-3"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-gray-700 mb-1"&gt;素食套餐需求人數&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="number" id="vegCount" min="0" max="10" value="0" class="w-full px-3 py-2.5 rounded-lg border border-gray-300 text-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-gray-700 mb-1"&gt;食物過敏或特殊需求&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="text" id="dietaryNote" placeholder="如：海鮮過敏、不吃牛肉" class="w-full px-3 py-2.5 rounded-lg border border-gray-300 text-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid sm:grid-cols-2 gap-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="block text-sm font-semibold text-gray-700 mb-1"&gt;WhatsApp / 聯絡電話 &lt;span class="text-rose-600"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;input type="tel" id="contactPhone" required placeholder="例如：+852 9123 4567" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-rosewood focus:border-rosewood outline-none transition text-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="block text-sm font-semibold text-gray-700 mb-1"&gt;電郵信箱 (選填)&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;input type="email" id="contactEmail" placeholder="yourname@example.com" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-rosewood focus:border-rosewood outline-none transition text-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label class="block text-sm font-semibold text-gray-700 mb-1"&gt;給新人的祝福語句 (Blessings)&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;textarea id="blessingMsg" rows="3" placeholder="請寫下您對新人的美滿祝福..." class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-rosewood focus:border-rosewood outline-none transition text-sm"&gt;&lt;/textarea&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button type="submit" class="w-full bg-rosewood hover:bg-rose-800 text-white font-bold py-4 rounded-2xl shadow-xl transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-paper-plane"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span&gt;送出出席回覆 Submit RSVP&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/form&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="adminModal" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden flex items-center justify-center p-2 sm:p-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-white rounded-3xl max-w-5xl w-full max-h-[92vh] flex flex-col shadow-2xl overflow-hidden border border-amber-300/40"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Modal Header --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-gradient-to-r from-rosewood to-burgundy text-white p-5 flex justify-between items-center shrink-0"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex items-center gap-3"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="w-10 h-10 rounded-full bg-amber-400/20 flex items-center justify-center border border-amber-300/40"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-chart-line text-amber-300"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-bold text-lg sm:text-xl"&gt;婚禮賓客回覆後台數據管理&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-rose-200"&gt;Sophia &amp;amp; Kaiho 賓客統計與 Excel / CSV 導出中心&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="closeAdminModal()" class="text-white/80 hover:text-white p-2 rounded-full hover:bg-white/10 transition"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-xmark text-xl"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- PIN Auth Guard View --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="adminAuthView" class="p-8 text-center my-auto max-w-md mx-auto"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-16 h-16 bg-amber-50 text-amber-600 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl border border-amber-200"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-lock"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h4 class="text-xl font-bold text-darkwarm mb-2"&gt;請輸入新人管理 PIN 碼&lt;/h4&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xs text-gray-500 mb-6"&gt;請輸入管理密碼以查看賓客數據與下載 Excel&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex gap-2 justify-center mb-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="password" id="pinInput" placeholder="請輸入 PIN 碼" maxlength="8" class="px-4 py-3 border border-gray-300 rounded-xl text-center text-lg tracking-widest font-mono outline-none focus:ring-2 focus:ring-rosewood w-48"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="verifyPin()" class="bg-rosewood hover:bg-rose-800 text-white font-bold px-6 py-3 rounded-xl transition"&gt;解鎖&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p id="pinError" class="text-xs text-red-500 hidden font-medium"&gt;PIN 碼不正確，請重新輸入&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Main Dashboard View (Hidden until authenticated) --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="adminDashboardView" class="hidden flex-1 overflow-y-auto custom-scrollbar p-4 sm:p-6 space-y-6"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Summary Metrics Cards --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-rose-50/60 p-4 rounded-2xl border border-rose-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs text-rose-800 font-semibold uppercase"&gt;總填寫回覆&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="text-2xl sm:text-3xl font-bold text-rosewood mt-1" id="statTotalResponses"&gt;0&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-[10px] text-gray-500"&gt;筆填寫紀錄&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-amber-50/60 p-4 rounded-2xl border border-amber-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs text-amber-800 font-semibold uppercase"&gt;預計出席總人數&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="text-2xl sm:text-3xl font-bold text-amber-700 mt-1" id="statTotalAttending"&gt;0&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-[10px] text-gray-500" id="statAdultChildBreakdown"&gt;大人 0 | 小孩 0&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-emerald-50/60 p-4 rounded-2xl border border-emerald-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs text-emerald-800 font-semibold uppercase"&gt;素食需求餐數&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="text-2xl sm:text-3xl font-bold text-emerald-700 mt-1" id="statVegMeals"&gt;0&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-[10px] text-gray-500"&gt;份特別素餐&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-blue-50/60 p-4 rounded-2xl border border-blue-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs text-blue-800 font-semibold uppercase"&gt;嬰兒座椅需求&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="text-2xl sm:text-3xl font-bold text-blue-700 mt-1" id="statBabyChairs"&gt;0&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-[10px] text-gray-500"&gt;張嬰兒椅&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Action Controls &amp; Filters --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex flex-col sm:flex-row justify-between items-stretch sm:items-center gap-3 bg-gray-50 p-4 rounded-2xl border border-gray-200"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-wrap items-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;input type="text" id="searchInput" oninput="renderAdminTable()" placeholder="搜尋姓名或電話..." class="px-3.5 py-2 rounded-xl border border-gray-300 text-xs sm:text-sm outline-none focus:ring-1 focus:ring-rosewood w-full sm:w-48"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">                        </span></p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;select id="filterStatus" onchange="renderAdminTable()" class="px-3 py-2 rounded-xl border border-gray-300 text-xs sm:text-sm outline-none focus:ring-1 focus:ring-rosewood"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="ALL"&gt;全部出席狀態&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="出席"&gt;僅限 出席&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="不便出席"&gt;僅限 不便出席&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="尚不確定"&gt;僅限 尚不確定&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/select&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;select id="filterSide" onchange="renderAdminTable()" class="px-3 py-2 rounded-xl border border-gray-300 text-xs sm:text-sm outline-none focus:ring-1 focus:ring-rosewood"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="ALL"&gt;全部親友類型&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="新郎親友"&gt;新郎親友&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="新娘親友"&gt;新娘親友&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="共同好友"&gt;共同好友&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="長輩公司/貴賓"&gt;長輩貴賓&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/select&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button onclick="exportToCSV()" class="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold shadow transition flex items-center gap-1.5 w-full sm:w-auto justify-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fa-solid fa-file-excel"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span&gt;一鍵導出 Excel / CSV&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button onclick="addDummyRsvp()" class="bg-gray-200 hover:bg-gray-300 text-gray-700 px-3 py-2 rounded-xl text-xs font-medium transition whitespace-nowrap" title="加入模擬測試數據"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>+ 測試數據</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Responses Table --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="overflow-x-auto rounded-2xl border border-gray-200 bg-white shadow-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;table class="w-full text-left text-xs sm:text-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;thead class="bg-gray-100 text-gray-700 font-bold border-b border-gray-200"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="p-3"&gt;賓客姓名&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="p-3"&gt;身分關係&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="p-3"&gt;出席狀態&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="p-3 text-center"&gt;大人&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="p-3 text-center"&gt;小孩&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="p-3 text-center"&gt;素食&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="p-3 text-center"&gt;嬰兒椅&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="p-3"&gt;聯絡電話&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="p-3"&gt;祝福語 / 備註&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;th class="p-3 text-center"&gt;操作&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;tbody id="rsvpTableBody" class="divide-y divide-gray-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;!-- Table rows injected dynamically --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/table&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="toast" class="fixed bottom-6 right-6 z-50 bg-gray-900 text-white px-5 py-3 rounded-2xl shadow-2xl text-xs sm:text-sm flex items-center gap-2 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;i id="toastIcon" class="fa-solid fa-circle-check text-emerald-400 text-base"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;span id="toastMsg"&gt;通知訊息&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- RSVP Success Modal --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="successModal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs hidden flex items-center justify-center p-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-white rounded-3xl p-8 max-w-md w-full text-center shadow-2xl border gold-border animate-bounce-short"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="w-16 h-16 bg-rose-50 text-rosewood rounded-full flex items-center justify-center mx-auto mb-4 text-3xl"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;i class="fa-solid fa-heart"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="text-2xl font-bold text-darkwarm mb-2"&gt;感謝您的出席回覆！&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-sm text-gray-600 mb-6" id="successModalText"&gt;您的資料已順利送出，我們期待於婚禮現場與您共享喜悅！&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex flex-col gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="addToCalendar()" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-3 rounded-xl text-sm transition"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-regular fa-calendar-plus mr-1"&gt;&lt;/i&gt;將婚禮日期加入 Google 行事曆</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="closeSuccessModal()" class="bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-2.5 rounded-xl text-sm transition"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>關閉視窗</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Storage Key</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const STORAGE_KEY = 'wedding_rsvps_data_v1';</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Initial Sample Data if empty</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const initialSamples = [</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ id: '1', name: '陳大文', side: '新郎親友', attending: '出席', adult: 2, child: 1, veg: 0, babyChair: 1, phone: '+852 9876 5432', email: 'chan@example.com', dietaryNote: '', blessing: '祝 Sophia &amp; Kaiho 新婚快樂，永結同心！', timestamp: new Date().toISOString() },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ id: '2', name: '李美麗', side: '新娘親友', attending: '出席', adult: 1, child: 0, veg: 1, babyChair: 0, phone: '+852 9123 8888', email: '', dietaryNote: '全素食', blessing: '百年好合，早生貴子！', timestamp: new Date().toISOString() },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ id: '3', name: '黃醫生', side: '長輩公司/貴賓', attending: '尚不確定', adult: 1, child: 0, veg: 0, babyChair: 0, phone: '+852 6543 2100', email: 'drwong@example.com', dietaryNote: '', blessing: '恭喜新婚之喜！', timestamp: new Date().toISOString() }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Global State</p>
-<p class="p1"><span class="Apple-converted-space">        </span>let rsvpList = [];</p>
-<p class="p1"><span class="Apple-converted-space">        </span>let isAdminAuthenticated = false;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Initialize App on load</p>
-<p class="p1"><span class="Apple-converted-space">        </span>window.onload = function() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>loadRsvps();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>startCountdown();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>toggleAttendeeCounts();</p>
-<p class="p1"><span class="Apple-converted-space">        </span>};</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Load data from LocalStorage</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function loadRsvps() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const raw = localStorage.getItem(STORAGE_KEY);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (!raw) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>rsvpList = [...initialSamples];</p>
-<p class="p1"><span class="Apple-converted-space">                </span>saveRsvps();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>try {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>rsvpList = JSON.parse(raw);</p>
-<p class="p1"><span class="Apple-converted-space">                </span>} catch(e) {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>rsvpList = [...initialSamples];</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function saveRsvps() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>localStorage.setItem(STORAGE_KEY, JSON.stringify(rsvpList));</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Countdown Timer Logic</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function startCountdown() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const weddingDate = new Date("2027-02-20T16:30:00").getTime();</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>function update() {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const now = new Date().getTime();</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const distance = weddingDate - now;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>if (distance &lt; 0) {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>document.getElementById('count-days').innerText = '00';</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>document.getElementById('count-hours').innerText = '00';</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>document.getElementById('count-mins').innerText = '00';</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>document.getElementById('count-secs').innerText = '00';</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>return;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>const days = Math.floor(distance / (1000 * 60 * 60 * 24));</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const mins = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const secs = Math.floor((distance % (1000 * 60)) / 1000);</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('count-days').innerText = String(days).padStart(2, '0');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('count-hours').innerText = String(hours).padStart(2, '0');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('count-mins').innerText = String(mins).padStart(2, '0');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('count-secs').innerText = String(secs).padStart(2, '0');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>update();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>setInterval(update, 1000);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Toggle attendee counts fields based on attending status</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function toggleAttendeeCounts() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const status = document.getElementById('attending').value;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const container = document.getElementById('attendingDetails');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (status === '出席') {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>container.style.display = 'block';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>container.style.display = 'none';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// FAQ Toggle logic</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function toggleFaq(index) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const ans = document.getElementById(`faq-ans-${index}`);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const icon = document.getElementById(`faq-icon-${index}`);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (ans.classList.contains('hidden')) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>ans.classList.remove('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>icon.style.transform = 'rotate(180deg)';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>ans.classList.add('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>icon.style.transform = 'rotate(0deg)';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Handle RSVP Form Submission</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function handleRsvpSubmit(event) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>event.preventDefault();</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const name = document.getElementById('guestName').value.trim();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const side = document.getElementById('guestSide').value;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const attending = document.getElementById('attending').value;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const adult = attending === '出席' ? parseInt(document.getElementById('adultCount').value) || 1 : 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const child = attending === '出席' ? parseInt(document.getElementById('childCount').value) || 0 : 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const babyChair = attending === '出席' ? parseInt(document.getElementById('babyChair').value) || 0 : 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const veg = attending === '出席' ? parseInt(document.getElementById('vegCount').value) || 0 : 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const dietaryNote = document.getElementById('dietaryNote').value.trim();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const phone = document.getElementById('contactPhone').value.trim();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const email = document.getElementById('contactEmail').value.trim();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const blessing = document.getElementById('blessingMsg').value.trim();</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const newEntry = {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>id: Date.now().toString(),</p>
-<p class="p1"><span class="Apple-converted-space">                </span>name,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>side,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>attending,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>adult,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>child,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>veg,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>babyChair,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>phone,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>email,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>dietaryNote,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>blessing,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>timestamp: new Date().toISOString()</p>
-<p class="p1"><span class="Apple-converted-space">            </span>};</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>rsvpList.unshift(newEntry);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>saveRsvps();</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// Reset Form</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('rsvpForm').reset();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>toggleAttendeeCounts();</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// Show Success Modal</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const modalText = attending === '出席'<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>? `感謝 ${name} 的回覆！已成功記錄 ${adult} 位大人，期待 2027/02/20 婚禮與您相見！`</p>
-<p class="p1"><span class="Apple-converted-space">                </span>: `感謝 ${name} 的回覆與祝福！雖然本次無法親臨現場，您的祝褔我們收到了！`;</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('successModalText').innerText = modalText;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('successModal').classList.remove('hidden');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>showToast("出席回覆已成功送出！");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function closeSuccessModal() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('successModal').classList.add('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Google Calendar Generator</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function addToCalendar() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const title = encodeURIComponent("Sophia &amp; Kaiho 婚禮喜宴");</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const details = encodeURIComponent("誠摯邀請您參與 Sophia &amp; Kaiho 的婚禮與自助餐午宴！\n10:00 簽到迎賓 | 11:00 戶外草地證婚 | 12:30 自助餐午宴");</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const location = encodeURIComponent("The White Barn HK (香港錦田水尾村 351 號)");</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const dates = "20270220T020000Z/20270220T070000Z"; // 10:00 AM - 3:00 PM HK time (UTC 02:00-07:00)</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const googleUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=${title}&amp;dates=${dates}&amp;details=${details}&amp;location=${location}`;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>window.open(googleUrl, '_blank');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// WhatsApp Share Link Generator</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function shareOnWhatsApp() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const currentUrl = window.location.href;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const message = `親愛的聚會親友您好！Sophia &amp; Kaiho 將於 2027 年 2 月 20 日（星期六）舉行婚禮，誠摯邀請您出席我們的戶外草地證婚與自助餐午宴！\n\n時間：上午 10:00 簽到迎賓 | 11:00 證婚 | 12:30 午宴\n地點：The White Barn HK (香港錦田水尾村 351 號)\n\n請透過下方連結查看詳情並填寫出席回覆 (RSVP)：\n${currentUrl}`;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const waUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>window.open(waUrl, '_blank');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Admin Auth &amp; Modal controls</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function openAdminModal() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('adminModal').classList.remove('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (isAdminAuthenticated) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>showAdminDashboard();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('adminAuthView').classList.remove('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('adminDashboardView').classList.add('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function closeAdminModal() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('adminModal').classList.add('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function verifyPin() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const pin = document.getElementById('pinInput').value;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (pin === '160421') {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>isAdminAuthenticated = true;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('pinError').classList.add('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>showAdminDashboard();</p>
-<p class="p1"><span class="Apple-converted-space">                </span>showToast("解鎖成功！歡迎登入新人後台");</p>
-<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('pinError').classList.remove('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function showAdminDashboard() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('adminAuthView').classList.add('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('adminDashboardView').classList.remove('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderAdminTable();</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function renderAdminTable() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>loadRsvps();</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// Calculate Metrics</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let totalResponses = rsvpList.length;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let totalAttending = 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let totalAdults = 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let totalChildren = 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let totalVeg = 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let totalBabyChairs = 0;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>rsvpList.forEach(item =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>if (item.attending === '出席') {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>totalAttending += (item.adult + item.child);</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>totalAdults += item.adult;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>totalChildren += item.child;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>totalVeg += item.veg;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>totalBabyChairs += item.babyChair;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('statTotalResponses').innerText = totalResponses;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('statTotalAttending').innerText = totalAttending;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('statAdultChildBreakdown').innerText = `大人 ${totalAdults} | 小孩 ${totalChildren}`;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('statVegMeals').innerText = totalVeg;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('statBabyChairs').innerText = totalBabyChairs;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// Filter Table</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const search = document.getElementById('searchInput').value.toLowerCase();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const filterStatus = document.getElementById('filterStatus').value;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const filterSide = document.getElementById('filterSide').value;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const tbody = document.getElementById('rsvpTableBody');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>tbody.innerHTML = '';</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const filtered = rsvpList.filter(item =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const matchSearch = item.name.toLowerCase().includes(search) || item.phone.includes(search);</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const matchStatus = filterStatus === 'ALL' || item.attending === filterStatus;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const matchSide = filterSide === 'ALL' || item.side === filterSide;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>return matchSearch &amp;&amp; matchStatus &amp;&amp; matchSide;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (filtered.length === 0) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>tbody.innerHTML = `&lt;tr&gt;&lt;td colspan="10" class="p-8 text-center text-gray-400"&gt;目前尚無符合條件的回覆紀錄&lt;/td&gt;&lt;/tr&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>filtered.forEach(item =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const tr = document.createElement('tr');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>tr.className = 'hover:bg-rose-50/40 transition';</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>const statusBadge = item.attending === '出席'</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>? `&lt;span class="bg-emerald-100 text-emerald-800 text-xs px-2.5 py-1 rounded-full font-semibold"&gt;🎉 出席&lt;/span&gt;`</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>: item.attending === '不便出席'</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>? `&lt;span class="bg-gray-100 text-gray-600 text-xs px-2.5 py-1 rounded-full"&gt;不便出席&lt;/span&gt;`</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>: `&lt;span class="bg-amber-100 text-amber-800 text-xs px-2.5 py-1 rounded-full"&gt;尚不確定&lt;/span&gt;`;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>tr.innerHTML = `</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="p-3 font-bold text-darkwarm"&gt;${escapeHtml(item.name)}&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="p-3 text-xs text-gray-600"&gt;${escapeHtml(item.side)}&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="p-3"&gt;${statusBadge}&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="p-3 text-center font-semibold"&gt;${item.attending === '出席' ? item.adult : '-'}&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="p-3 text-center text-gray-600"&gt;${item.attending === '出席' ? item.child : '-'}&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="p-3 text-center ${item.veg &gt; 0 ? 'text-emerald-700 font-bold' : 'text-gray-400'}"&gt;${item.veg || '-'}&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="p-3 text-center ${item.babyChair &gt; 0 ? 'text-blue-700 font-bold' : 'text-gray-400'}"&gt;${item.babyChair || '-'}&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="p-3 font-mono text-xs"&gt;${escapeHtml(item.phone)}&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="p-3 text-xs text-gray-600 max-w-xs truncate" title="${escapeHtml(item.blessing || '')}"&gt;${escapeHtml(item.blessing || '無')}&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="p-3 text-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button onclick="deleteRsvp('${item.id}')" class="p-1.5 text-red-500 hover:text-red-700 hover:bg-red-50 rounded transition" title="刪除單筆紀錄"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fa-solid fa-trash"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>`;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>tbody.appendChild(tr);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function exportToCSV() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (rsvpList.length === 0) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>showToast("無可導出的數據紀錄", "error");</p>
-<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const headers = ["姓名", "身分關係", "出席狀態", "大人人數", "小孩人數", "素食需求數", "嬰兒座椅數", "聯絡電話", "電郵信箱", "飲食備註", "祝福語句", "填寫時間"];</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const rows = rsvpList.map(item =&gt; [</p>
-<p class="p1"><span class="Apple-converted-space">                </span>`"${item.name.replace(/"/g, '""')}"`,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>`"${item.side.replace(/"/g, '""')}"`,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>`"${item.attending}"`,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>item.adult || 0,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>item.child || 0,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>item.veg || 0,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>item.babyChair || 0,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>`"${item.phone}"`,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>`"${(item.email || '').replace(/"/g, '""')}"`,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>`"${(item.dietaryNote || '').replace(/"/g, '""')}"`,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>`"${(item.blessing || '').replace(/"/g, '""')}"`,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>`"${new Date(item.timestamp).toLocaleString()}"`</p>
-<p class="p1"><span class="Apple-converted-space">            </span>]);</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>let csvContent = headers.join(",") + "\n" + rows.map(e =&gt; e.join(",")).join("\n");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// UTF-8 BOM (\uFEFF) ensures Chinese characters display correctly in Excel!</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const blob = new Blob(["\uFEFF" + csvContent], { type: "text/csv;charset=utf-8;" });</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const url = URL.createObjectURL(blob);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const link = document.createElement("a");</p>
-<p class="p1"><span class="Apple-converted-space">            </span>link.setAttribute("href", url);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>link.setAttribute("download", `Sophia_Kaiho_Wedding_RSVP_${new Date().toISOString().slice(0,10)}.csv`);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.body.appendChild(link);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>link.click();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.body.removeChild(link);</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>showToast("Excel / CSV 檔案已順利下載！");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function deleteRsvp(id) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>rsvpList = rsvpList.filter(item =&gt; item.id !== id);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>saveRsvps();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderAdminTable();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>showToast("已刪除該筆資料");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function addDummyRsvp() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const names = ['王大明', '周芷若', '趙敏', '張無忌'];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const randomName = names[Math.floor(Math.random() * names.length)] + Math.floor(Math.random() * 90 + 10);</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const dummy = {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>id: Date.now().toString(),</p>
-<p class="p1"><span class="Apple-converted-space">                </span>name: randomName,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>side: '共同好友',</p>
-<p class="p1"><span class="Apple-converted-space">                </span>attending: '出席',</p>
-<p class="p1"><span class="Apple-converted-space">                </span>adult: Math.floor(Math.random() * 2) + 1,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>child: Math.floor(Math.random() * 2),</p>
-<p class="p1"><span class="Apple-converted-space">                </span>veg: Math.floor(Math.random() * 2),</p>
-<p class="p1"><span class="Apple-converted-space">                </span>babyChair: Math.floor(Math.random() * 2),</p>
-<p class="p1"><span class="Apple-converted-space">                </span>phone: '+852 9000 ' + Math.floor(Math.random() * 8999 + 1000),</p>
-<p class="p1"><span class="Apple-converted-space">                </span>email: 'guest@example.com',</p>
-<p class="p1"><span class="Apple-converted-space">                </span>dietaryNote: '無特別要求',</p>
-<p class="p1"><span class="Apple-converted-space">                </span>blessing: '祝喜結連理，新婚快樂！',</p>
-<p class="p1"><span class="Apple-converted-space">                </span>timestamp: new Date().toISOString()</p>
-<p class="p1"><span class="Apple-converted-space">            </span>};</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>rsvpList.unshift(dummy);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>saveRsvps();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderAdminTable();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>showToast("已成功加入模擬測試數據");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function showToast(msg, type = "success") {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const toast = document.getElementById('toast');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const toastMsg = document.getElementById('toastMsg');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const toastIcon = document.getElementById('toastIcon');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>toastMsg.innerText = msg;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (type === "error") {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>toastIcon.className = "fa-solid fa-triangle-exclamation text-red-400 text-base";</p>
-<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>toastIcon.className = "fa-solid fa-circle-check text-emerald-400 text-base";</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>toast.classList.remove('translate-y-20', 'opacity-0');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>toast.classList.add('translate-y-0', 'opacity-100');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>toast.classList.remove('translate-y-0', 'opacity-100');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>toast.classList.add('translate-y-20', 'opacity-0');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}, 3000);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function escapeHtml(str) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (!str) return '';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>return str.replace(/[&amp;&lt;&gt;"']/g, function(m) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>return {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>'&amp;': '&amp;amp;',</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>'&lt;': '&amp;lt;',</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>'&gt;': '&amp;gt;',</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>'"': '&amp;quot;',</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>"'": '&amp;#039;'</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}[m];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+<body class="bg-pearl text-darkwarm font-serif antialiased selection:bg-blush selection:text-rosewood">
+
+    <nav class="fixed top-0 left-0 right-0 z-40 bg-glass border-b border-rose-100/80 shadow-sm transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#hero" class="font-cinzel text-xl md:text-2xl font-bold tracking-widest text-rosewood hover:opacity-80 transition flex items-center gap-2">
+                <i class="fa-solid fa-heart text-amber-500 text-sm"></i> S & K
+            </a>
+            
+            <div class="hidden lg:flex space-x-6 text-sm tracking-wider text-gray-700 font-medium">
+                <a href="#story" class="hover:text-rosewood transition">我們的故事</a>
+                <a href="#schedule" class="hover:text-rosewood transition">流程時間</a>
+                <a href="#location" class="hover:text-rosewood transition">地點交通</a>
+                <a href="#dresscode" class="hover:text-rosewood transition">服裝風格</a>
+                <a href="#faq" class="hover:text-rosewood transition">常見問題</a>
+                <a href="#rsvp" class="hover:text-rosewood transition font-bold text-rosewood">出席回覆</a>
+            </div>
+
+            <div class="flex items-center space-x-2">
+                <button onclick="shareOnWhatsApp()" class="bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-1.5 rounded-full text-xs md:text-sm font-medium shadow transition flex items-center gap-1.5" title="以 WhatsApp 分享請柬">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span class="hidden sm:inline">WhatsApp 分享</span>
+                </button>
+
+                <a href="#rsvp" class="bg-rosewood hover:bg-rose-800 text-white px-3.5 py-1.5 rounded-full text-xs md:text-sm font-medium shadow-md transition transform hover:-translate-y-0.5 flex items-center gap-1.5">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <span>出席回覆</span>
+                </a>
+
+                <button onclick="openAdminModal()" title="新人管理後台" class="p-2 text-amber-700 hover:text-rosewood hover:bg-amber-50 rounded-full transition relative group" id="adminBtn">
+                    <i class="fa-solid fa-chart-pie text-base"></i>
+                    <span class="absolute -bottom-8 right-0 bg-gray-800 text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition whitespace-nowrap">新人後台</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="relative min-h-screen flex items-center justify-center hero-bg text-white px-4 pt-20 pb-12">
+        <div class="text-center max-w-3xl mx-auto py-10 px-6 sm:px-10 rounded-3xl backdrop-blur-md bg-black/30 border border-white/20 shadow-2xl">
+            <span class="font-cinzel text-xs sm:text-sm tracking-[0.3em] uppercase text-amber-300 block mb-3 font-semibold">
+                — WE ARE GETTING MARRIED —
+            </span>
+            <h1 class="font-playfair text-4xl sm:text-6xl md:text-7xl font-bold tracking-wide my-4 text-white drop-shadow-lg">
+                Sophia <span class="font-serif text-3xl sm:text-5xl text-amber-200 font-normal">&amp;</span> Kaiho
+            </h1>
+            <p class="text-base sm:text-lg md:text-xl font-light tracking-widest text-rose-100 my-4">
+                誠摯邀請您見證我們的幸福時刻，與我們共享喜樂
+            </p>
+            <div class="w-20 h-0.5 bg-amber-400/80 mx-auto my-6"></div>
+            
+            <p class="text-base sm:text-lg font-medium tracking-wider mb-2">
+                <i class="fa-regular fa-calendar-check text-amber-300 mr-2"></i>2027 年 2 月 20 日（星期六）上午 10:00
+            </p>
+            <p class="text-xs sm:text-sm text-gray-200 mb-8">
+                <i class="fa-solid fa-location-dot text-amber-300 mr-1.5"></i>The White Barn HK (香港錦田水尾村 351 號)
+            </p>
+
+            <!-- Countdown Timer -->
+            <div class="grid grid-cols-4 gap-2 sm:gap-4 max-w-md mx-auto mb-10 text-center">
+                <div class="bg-black/40 backdrop-blur-md rounded-2xl p-3 border border-amber-300/30">
+                    <span id="count-days" class="font-cinzel text-2xl sm:text-4xl font-bold text-amber-200 block">00</span>
+                    <span class="text-[10px] sm:text-xs text-gray-200 uppercase tracking-widest">天 Days</span>
+                </div>
+                <div class="bg-black/40 backdrop-blur-md rounded-2xl p-3 border border-amber-300/30">
+                    <span id="count-hours" class="font-cinzel text-2xl sm:text-4xl font-bold text-amber-200 block">00</span>
+                    <span class="text-[10px] sm:text-xs text-gray-200 uppercase tracking-widest">時 Hours</span>
+                </div>
+                <div class="bg-black/40 backdrop-blur-md rounded-2xl p-3 border border-amber-300/30">
+                    <span id="count-mins" class="font-cinzel text-2xl sm:text-4xl font-bold text-amber-200 block">00</span>
+                    <span class="text-[10px] sm:text-xs text-gray-200 uppercase tracking-widest">分 Mins</span>
+                </div>
+                <div class="bg-black/40 backdrop-blur-md rounded-2xl p-3 border border-amber-300/30">
+                    <span id="count-secs" class="font-cinzel text-2xl sm:text-4xl font-bold text-amber-200 block">00</span>
+                    <span class="text-[10px] sm:text-xs text-gray-200 uppercase tracking-widest">秒 Secs</span>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#rsvp" class="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-950 font-bold px-8 py-3.5 rounded-full shadow-lg transition transform hover:scale-105 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-heart text-rosewood"></i>
+                    <span>填寫出席回覆 (RSVP)</span>
+                </a>
+                <button onclick="addToCalendar()" class="bg-white/20 hover:bg-white/30 border border-white/40 text-white font-medium px-6 py-3.5 rounded-full backdrop-blur-md transition flex items-center justify-center gap-2">
+                    <i class="fa-regular fa-calendar-plus"></i>
+                    <span>加入 Google 行事曆</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="story" class="py-20 px-4 max-w-5xl mx-auto">
+        <div class="text-center mb-14">
+            <span class="font-cinzel text-xs tracking-widest uppercase text-rosewood block mb-1">OUR STORY</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-darkwarm">我們的故事</h2>
+            <div class="w-12 h-0.5 bg-rosewood mx-auto mt-3"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+            <div class="relative group">
+                <div class="absolute -top-3 -left-3 w-full h-full border-2 border-champagne rounded-2xl -z-10 group-hover:top-0 group-hover:left-0 transition-all duration-300"></div>
+                <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80" alt="Couple Portrait" class="rounded-2xl shadow-xl w-full h-[420px] object-cover">
+            </div>
+            <div class="space-y-4 text-gray-700 leading-relaxed">
+                <span class="text-xs font-semibold uppercase tracking-wider text-amber-700 bg-amber-50 px-3 py-1 rounded-full border border-amber-200">Starting Our Journey Together</span>
+                <h3 class="font-playfair text-2xl md:text-3xl font-bold text-rosewood">相識於微時，同相守至餘生</h3>
+                <p>
+                    我們的緣分，始於微時。從小學頒獎禮上那次匆匆的初次相遇，到同為小學、中學甚至大學的同窗歲月，上天彷彿早就在我們的人生故事裡悄悄埋下了伏線。
+                </p>
+                <p>
+                    在中學的校園電視台裡，我們因為共同的熱情而走近、變得無話不談。陪伴著彼此走過青春歲月的起起跌跌，我們由摯友牽手成為戀人。這些年來，我們攜手走過無數風景，在不同的國家留下歡笑與足跡。
+                </p>
+                <p>
+                    漫長歲月裡，我們是彼此成長的見證者，也是最堅定的陪伴者。今天，我們帶著這份歷久彌新的默契與愛意，決定攜手踏入人生全新的章節。
+                </p>
+                <div class="p-5 bg-blush/60 rounded-2xl border-l-4 border-rosewood italic text-rosewood font-serif mt-6 shadow-sm">
+                    「從同窗到伴侶，漫漫歲月，感謝身邊一直是你。」
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule" class="py-20 bg-blush/30 border-y border-rose-100/80">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-14">
+                <span class="font-cinzel text-xs tracking-widest uppercase text-rosewood block mb-1">PROGRAM SCHEDULE</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-darkwarm">婚禮當天流程</h2>
+                <div class="w-12 h-0.5 bg-rosewood mx-auto mt-3"></div>
+            </div>
+
+            <div class="relative border-l-2 border-rosewood/30 ml-4 md:ml-32 space-y-10 pl-6 md:pl-10">
+                <!-- Timeline Item 1 -->
+                <div class="relative group">
+                    <div class="absolute -left-[31px] md:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-rosewood border-4 border-white shadow-md"></div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-1">
+                        <span class="font-cinzel font-bold text-rosewood text-xl">10:00</span>
+                        <span class="text-xs bg-rose-100 text-rosewood px-3 py-1 rounded-full font-medium w-fit mt-1 md:mt-0">接待處 / 迎賓區</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-darkwarm">賓客簽到與迎賓</h3>
+                    <p class="text-gray-600 text-sm mt-1">賓客蒞臨簽到，享用精緻迎賓飲品與小餐點，於戶外草坪及特設背板前合照留念。</p>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="relative group">
+                    <div class="absolute -left-[31px] md:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-rosewood border-4 border-white shadow-md"></div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-1">
+                        <span class="font-cinzel font-bold text-rosewood text-xl">11:00</span>
+                        <span class="text-xs bg-rose-100 text-rosewood px-3 py-1 rounded-full font-medium w-fit mt-1 md:mt-0">戶外草地證婚區</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-darkwarm">戶外草地證婚儀式</h3>
+                    <p class="text-gray-600 text-sm mt-1">在蔚藍天空與綠意草坪的見證下，新人宣讀誓言、交換戒指，並接受親友的熱烈祝福。</p>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="relative group">
+                    <div class="absolute -left-[31px] md:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-rosewood border-4 border-white shadow-md"></div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-1">
+                        <span class="font-cinzel font-bold text-rosewood text-xl">12:30</span>
+                        <span class="text-xs bg-amber-100 text-amber-800 px-3 py-1 rounded-full font-medium w-fit mt-1 md:mt-0 flex items-center gap-1">
+                            <i class="fa-solid fa-utensils text-xs"></i> 自助餐午宴 (Buffet)
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold text-darkwarm">婚禮午宴 (Buffet 美饌宴席)</h3>
+                    <p class="text-gray-600 text-sm mt-1">午宴將以<strong>自助餐 (Buffet) 形式</strong>進行，提供多元化美饌與精緻甜點，讓大家可以在輕鬆歡樂的氛圍下自由交談與享用美食。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="py-20 px-4 max-w-5xl mx-auto">
+        <div class="text-center mb-14">
+            <span class="font-cinzel text-xs tracking-widest uppercase text-rosewood block mb-1">LOCATION &amp; TRANSPORT</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-darkwarm">地點與交通指引</h2>
+            <div class="w-12 h-0.5 bg-rosewood mx-auto mt-3"></div>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8">
+            <!-- Venue Card -->
+            <div class="lg:col-span-1 bg-white p-7 rounded-3xl border border-rose-100 shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-14 h-14 rounded-2xl bg-rose-50 text-rosewood flex items-center justify-center text-2xl shadow-inner">
+                            <i class="fa-solid fa-warehouse text-amber-600"></i>
+                        </div>
+                        <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs px-3 py-1 rounded-full font-semibold flex items-center gap-1">
+                            <i class="fa-solid fa-paw"></i> 寵物友善場地
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-darkwarm mb-1">The White Barn HK</h3>
+                    <p class="text-rosewood font-medium text-sm mb-4">戶外草坪與戶外純白大木屋宴會廳</p>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        <i class="fa-solid fa-location-dot text-rosewood mr-2"></i>香港新界錦田水尾村 351 號
+                    </p>
+                    <hr class="my-4 border-rose-100">
+                    <p class="text-xs text-gray-500 leading-relaxed">
+                        * 請跟隨沿途婚禮指示牌進入場地，大門設有接待處引導賓客入座。歡迎攜帶寵物入場！
+                    </p>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-gray-100">
+                    <a href="https://maps.google.com/?q=The+White+Barn+HK" target="_blank" rel="noopener noreferrer" class="w-full bg-rosewood hover:bg-rose-800 text-white text-center py-3 rounded-2xl font-medium shadow transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <span>開啟 Google 地圖導航</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Transport Details -->
+            <div class="lg:col-span-2 space-y-4">
+                <!-- Google Maps Embedded Preview -->
+                <div class="w-full h-48 rounded-2xl overflow-hidden border border-rose-100 shadow-sm">
+                    <iframe 
+                        title="The White Barn HK Google Map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3688.136280808003!2d114.0543789!3d22.442654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f70040c83b29%3A0xbcacbfd34655041c!2sThe%20White%20Barn%20HK!5e0!3m2!1szh-TW!2shk!4v1700000000000!5m2!1szh-TW!2shk" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-rose-100 shadow-sm flex items-start space-x-4 hover:shadow-md transition">
+                    <div class="p-3 bg-rose-50 text-rosewood rounded-xl shrink-0 text-xl">
+                        <i class="fa-solid fa-train-subway"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg text-darkwarm mb-1">港鐵 / 接駁小巴搭乘指引</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            乘搭港鐵屯馬綫至<strong>錦上路站 (Kam Sheung Road Station) C 出口</strong>，可轉乘綠色專線小巴 <strong>601 號</strong> 或搭乘計程車/的士（車程約 5–8 分鐘）直達 The White Barn HK。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-rose-100 shadow-sm flex items-start space-x-4 hover:shadow-md transition">
+                    <div class="p-3 bg-rose-50 text-rosewood rounded-xl shrink-0 text-xl">
+                        <i class="fa-solid fa-square-parking"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg text-darkwarm mb-1">自駕泊車安排</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            場內設有賓客專屬免費停車位（數量有限，請提前於 RSVP Form 註明），場外水尾村亦設有公共停車場。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dresscode" class="py-20 bg-blush/20">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="font-cinzel text-xs tracking-widest uppercase text-rosewood block mb-1">DRESS CODE &amp; FAQ</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-darkwarm mb-3">服裝風格與注意事項</h2>
+                <p class="text-gray-600 text-sm">我們期待您穿著舒適優雅的服裝，一同拍攝溫馨美好的合照！</p>
+            </div>
+
+            <!-- Lawn & Attire Notice Banner -->
+            <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-5 mb-8 max-w-2xl mx-auto flex items-start space-x-3.5 shadow-sm">
+                <div class="text-amber-600 text-2xl shrink-0 mt-0.5">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+                <div class="text-xs sm:text-sm text-gray-700 leading-relaxed">
+                    <h4 class="font-bold text-amber-900 text-sm mb-1">草地場地鞋款、服裝與毛孩入場建議</h4>
+                    <p class="mb-1.5">由於證婚儀式將於<strong>戶外草地</strong>舉行，為讓您能自在舒適地走動：</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-600">
+                        <li><strong>鞋款建議：</strong>建議女士選擇<strong>粗跟鞋、楔型鞋 (Wedges) 或時尚平底鞋</strong>，避免穿著超細高跟鞋以防陷入草地泥土中。</li>
+                        <li><strong>午宴形式：</strong>婚禮午宴將以<strong>自助餐 (Buffet) 形式</strong>進行，穿著舒適輕便的半正式 (Semi-formal / Smart Casual) 禮服最為合適！</li>
+                        <li><strong>寵物友善：</strong>🐾 <strong>非常歡迎攜帶寵物/毛孩進場！</strong>場地為寵物友善環境，歡迎帶同愛寵前來一同分享喜悅與拍照留念。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Color Palette -->
+            <div class="bg-white p-8 rounded-3xl border border-rose-100 shadow-md mb-12 text-center max-w-2xl mx-auto">
+                <h3 class="text-lg font-bold text-rosewood mb-4">建議服裝色系 Recommended Palette</h3>
+                <div class="flex justify-center items-center space-x-4 sm:space-x-8 my-4">
+                    <div class="text-center">
+                        <div class="w-12 h-12 rounded-full bg-[#8B263E] mx-auto shadow border-2 border-white"></div>
+                        <span class="text-xs text-gray-600 mt-2 block">玫瑰紅</span>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 rounded-full bg-[#D4AF37] mx-auto shadow border-2 border-white"></div>
+                        <span class="text-xs text-gray-600 mt-2 block">香檳金</span>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 rounded-full bg-[#7C9082] mx-auto shadow border-2 border-white"></div>
+                        <span class="text-xs text-gray-600 mt-2 block">鼠尾草綠</span>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 rounded-full bg-[#F4E3E3] mx-auto shadow border-2 border-gray-200"></div>
+                        <span class="text-xs text-gray-600 mt-2 block">裸粉色</span>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-500 mt-2">著裝風格：半正式 / 便服正裝 (Semi-formal / Smart Casual)</p>
+            </div>
+
+            <!-- FAQ Accordion -->
+            <div id="faq" class="space-y-4 max-w-3xl mx-auto">
+                <div class="bg-white rounded-2xl border border-rose-100 p-5 shadow-sm">
+                    <button onclick="toggleFaq(1)" class="w-full flex justify-between items-center text-left font-bold text-darkwarm hover:text-rosewood transition">
+                        <span><i class="fa-regular fa-circle-question text-rosewood mr-2"></i>回覆截止日期是什麼時候？</span>
+                        <i id="faq-icon-1" class="fa-solid fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div id="faq-ans-1" class="hidden mt-3 pt-3 border-t border-gray-100 text-sm text-gray-600 leading-relaxed">
+                        請於 <strong>2027 年 1 月 15 日前</strong> 透過本網站填寫 RSVP 回覆，方便我們統計人數與安排自助餐座位及餐點。
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-rose-100 p-5 shadow-sm">
+                    <button onclick="toggleFaq(2)" class="w-full flex justify-between items-center text-left font-bold text-darkwarm hover:text-rosewood transition">
+                        <span><i class="fa-regular fa-circle-question text-rosewood mr-2"></i>午宴形式與素食 / 特殊飲食安排？</span>
+                        <i id="faq-icon-2" class="fa-solid fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div id="faq-ans-2" class="hidden mt-3 pt-3 border-t border-gray-100 text-sm text-gray-600 leading-relaxed">
+                        當天午宴為<strong>自助餐 (Buffet) 形式</strong>。自助餐區將備有各式素食菜式；如有嚴重過敏（如花生/海鮮）等特殊需求，請於 RSVP 表格中註明，我們將安排專屬餐點。
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-rose-100 p-5 shadow-sm">
+                    <button onclick="toggleFaq(3)" class="w-full flex justify-between items-center text-left font-bold text-darkwarm hover:text-rosewood transition">
+                        <span><i class="fa-regular fa-circle-question text-rosewood mr-2"></i>可以帶小朋友或嬰兒同往嗎？</span>
+                        <i id="faq-icon-3" class="fa-solid fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div id="faq-ans-3" class="hidden mt-3 pt-3 border-t border-gray-100 text-sm text-gray-600 leading-relaxed">
+                        非常歡迎！表格中有選項可勾選需要的「兒童座椅」與兒童人數，我們將預先備妥。草地場地也非常適合小朋友同樂！
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-rose-100 p-5 shadow-sm">
+                    <button onclick="toggleFaq(4)" class="w-full flex justify-between items-center text-left font-bold text-darkwarm hover:text-rosewood transition">
+                        <span><i class="fa-solid fa-paw text-rosewood mr-2"></i>可以帶同寵物（毛孩）出席嗎？</span>
+                        <i id="faq-icon-4" class="fa-solid fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div id="faq-ans-4" class="hidden mt-3 pt-3 border-t border-gray-100 text-sm text-gray-600 leading-relaxed">
+                        非常歡迎！The White Barn HK 為寵物友善場地 (Pet-Friendly)，歡迎帶著您的毛孩一同蒞臨戶外草坪與我們共享歡樂時刻並拍照留念！
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rsvp" class="py-20 px-4 max-w-3xl mx-auto">
+        <div class="bg-white p-6 sm:p-10 rounded-3xl border gold-border shadow-2xl relative">
+            <div class="text-center mb-8">
+                <span class="font-cinzel text-xs tracking-widest uppercase text-amber-600 block mb-1">R S V P</span>
+                <h2 class="text-3xl font-bold text-darkwarm">出席回覆登記</h2>
+                <p class="text-xs text-gray-500 mt-2">請於 2027 年 1 月 15 日前回覆，方便我們準備座位與宴席</p>
+            </div>
+
+            <form id="rsvpForm" onsubmit="handleRsvpSubmit(event)" class="space-y-6">
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-1">您的姓名 Name <span class="text-rose-600">*</span></label>
+                    <input type="text" id="guestName" required placeholder="例如：張小明 / Alex Cheung" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-rosewood focus:border-rosewood outline-none transition text-sm">
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">您的身分 / 關係 <span class="text-rose-600">*</span></label>
+                        <select id="guestSide" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-rosewood focus:border-rosewood outline-none transition text-sm">
+                            <option value="新郎親友">新郎親友 (Groom's Side)</option>
+                            <option value="新娘親友">新娘親友 (Bride's Side)</option>
+                            <option value="共同好友">共同好友 (Mutual Friends)</option>
+                            <option value="長輩公司/貴賓">長輩公司 / 貴賓 (VIP)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">是否出席？ <span class="text-rose-600">*</span></label>
+                        <select id="attending" required onchange="toggleAttendeeCounts()" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-rosewood focus:border-rosewood outline-none transition text-sm">
+                            <option value="出席">🎉 欣然出席 (Will Attend)</option>
+                            <option value="不便出席">祝福滿滿，不便出席 (Regretfully Decline)</option>
+                            <option value="尚不確定">尚不確定 (Not Sure Yet)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Attending details container -->
+                <div id="attendingDetails" class="space-y-4 p-4 bg-blush/40 rounded-2xl border border-rose-100">
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-700 mb-1">大人人數</label>
+                            <input type="number" id="adultCount" min="1" max="10" value="1" class="w-full px-3 py-2.5 rounded-lg border border-gray-300 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-700 mb-1">小孩人數 (不佔位)</label>
+                            <input type="number" id="childCount" min="0" max="5" value="0" class="w-full px-3 py-2.5 rounded-lg border border-gray-300 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-700 mb-1">嬰兒座椅需求</label>
+                            <input type="number" id="babyChair" min="0" max="5" value="0" class="w-full px-3 py-2.5 rounded-lg border border-gray-300 text-sm">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-700 mb-1">素食套餐需求人數</label>
+                            <input type="number" id="vegCount" min="0" max="10" value="0" class="w-full px-3 py-2.5 rounded-lg border border-gray-300 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-700 mb-1">食物過敏或特殊需求</label>
+                            <input type="text" id="dietaryNote" placeholder="如：海鮮過敏、不吃牛肉" class="w-full px-3 py-2.5 rounded-lg border border-gray-300 text-sm">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">WhatsApp / 聯絡電話 <span class="text-rose-600">*</span></label>
+                        <input type="tel" id="contactPhone" required placeholder="例如：+852 9123 4567" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-rosewood focus:border-rosewood outline-none transition text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">電郵信箱 (選填)</label>
+                        <input type="email" id="contactEmail" placeholder="yourname@example.com" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-rosewood focus:border-rosewood outline-none transition text-sm">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-1">給新人的祝福語句 (Blessings)</label>
+                    <textarea id="blessingMsg" rows="3" placeholder="請寫下您對新人的美滿祝福..." class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-rosewood focus:border-rosewood outline-none transition text-sm"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-rosewood hover:bg-rose-800 text-white font-bold py-4 rounded-2xl shadow-xl transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>送出出席回覆 Submit RSVP</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <div id="adminModal" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden flex items-center justify-center p-2 sm:p-4">
+        <div class="bg-white rounded-3xl max-w-5xl w-full max-h-[92vh] flex flex-col shadow-2xl overflow-hidden border border-amber-300/40">
+            <!-- Modal Header -->
+            <div class="bg-gradient-to-r from-rosewood to-burgundy text-white p-5 flex justify-between items-center shrink-0">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-amber-400/20 flex items-center justify-center border border-amber-300/40">
+                        <i class="fa-solid fa-chart-line text-amber-300"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg sm:text-xl">婚禮賓客回覆後台數據管理</h3>
+                        <p class="text-xs text-rose-200">Sophia &amp; Kaiho 賓客統計與 Excel / CSV 導出中心</p>
+                    </div>
+                </div>
+                <button onclick="closeAdminModal()" class="text-white/80 hover:text-white p-2 rounded-full hover:bg-white/10 transition">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+
+            <!-- PIN Auth Guard View -->
+            <div id="adminAuthView" class="p-8 text-center my-auto max-w-md mx-auto">
+                <div class="w-16 h-16 bg-amber-50 text-amber-600 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl border border-amber-200">
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <h4 class="text-xl font-bold text-darkwarm mb-2">請輸入新人管理 PIN 碼</h4>
+                <p class="text-xs text-gray-500 mb-6">請輸入管理密碼以查看賓客數據與下載 Excel</p>
+                <div class="flex gap-2 justify-center mb-4">
+                    <input type="password" id="pinInput" placeholder="請輸入 PIN 碼" maxlength="8" class="px-4 py-3 border border-gray-300 rounded-xl text-center text-lg tracking-widest font-mono outline-none focus:ring-2 focus:ring-rosewood w-48">
+                    <button onclick="verifyPin()" class="bg-rosewood hover:bg-rose-800 text-white font-bold px-6 py-3 rounded-xl transition">解鎖</button>
+                </div>
+                <p id="pinError" class="text-xs text-red-500 hidden font-medium">PIN 碼不正確，請重新輸入</p>
+            </div>
+
+            <!-- Main Dashboard View (Hidden until authenticated) -->
+            <div id="adminDashboardView" class="hidden flex-1 overflow-y-auto custom-scrollbar p-4 sm:p-6 space-y-6">
+                <!-- Summary Metrics Cards -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+                    <div class="bg-rose-50/60 p-4 rounded-2xl border border-rose-100">
+                        <span class="text-xs text-rose-800 font-semibold uppercase">總填寫回覆</span>
+                        <div class="text-2xl sm:text-3xl font-bold text-rosewood mt-1" id="statTotalResponses">0</div>
+                        <span class="text-[10px] text-gray-500">筆填寫紀錄</span>
+                    </div>
+
+                    <div class="bg-amber-50/60 p-4 rounded-2xl border border-amber-100">
+                        <span class="text-xs text-amber-800 font-semibold uppercase">預計出席總人數</span>
+                        <div class="text-2xl sm:text-3xl font-bold text-amber-700 mt-1" id="statTotalAttending">0</div>
+                        <span class="text-[10px] text-gray-500" id="statAdultChildBreakdown">大人 0 | 小孩 0</span>
+                    </div>
+
+                    <div class="bg-emerald-50/60 p-4 rounded-2xl border border-emerald-100">
+                        <span class="text-xs text-emerald-800 font-semibold uppercase">素食需求餐數</span>
+                        <div class="text-2xl sm:text-3xl font-bold text-emerald-700 mt-1" id="statVegMeals">0</div>
+                        <span class="text-[10px] text-gray-500">份特別素餐</span>
+                    </div>
+
+                    <div class="bg-blue-50/60 p-4 rounded-2xl border border-blue-100">
+                        <span class="text-xs text-blue-800 font-semibold uppercase">嬰兒座椅需求</span>
+                        <div class="text-2xl sm:text-3xl font-bold text-blue-700 mt-1" id="statBabyChairs">0</div>
+                        <span class="text-[10px] text-gray-500">張嬰兒椅</span>
+                    </div>
+                </div>
+
+                <!-- Action Controls & Filters -->
+                <div class="flex flex-col sm:flex-row justify-between items-stretch sm:items-center gap-3 bg-gray-50 p-4 rounded-2xl border border-gray-200">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <input type="text" id="searchInput" oninput="renderAdminTable()" placeholder="搜尋姓名或電話..." class="px-3.5 py-2 rounded-xl border border-gray-300 text-xs sm:text-sm outline-none focus:ring-1 focus:ring-rosewood w-full sm:w-48">
+                        
+                        <select id="filterStatus" onchange="renderAdminTable()" class="px-3 py-2 rounded-xl border border-gray-300 text-xs sm:text-sm outline-none focus:ring-1 focus:ring-rosewood">
+                            <option value="ALL">全部出席狀態</option>
+                            <option value="出席">僅限 出席</option>
+                            <option value="不便出席">僅限 不便出席</option>
+                            <option value="尚不確定">僅限 尚不確定</option>
+                        </select>
+
+                        <select id="filterSide" onchange="renderAdminTable()" class="px-3 py-2 rounded-xl border border-gray-300 text-xs sm:text-sm outline-none focus:ring-1 focus:ring-rosewood">
+                            <option value="ALL">全部親友類型</option>
+                            <option value="新郎親友">新郎親友</option>
+                            <option value="新娘親友">新娘親友</option>
+                            <option value="共同好友">共同好友</option>
+                            <option value="長輩公司/貴賓">長輩貴賓</option>
+                        </select>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <button onclick="exportToCSV()" class="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold shadow transition flex items-center gap-1.5 w-full sm:w-auto justify-center">
+                            <i class="fa-solid fa-file-excel"></i>
+                            <span>一鍵導出 Excel / CSV</span>
+                        </button>
+                        <button onclick="addDummyRsvp()" class="bg-gray-200 hover:bg-gray-300 text-gray-700 px-3 py-2 rounded-xl text-xs font-medium transition whitespace-nowrap" title="加入模擬測試數據">
+                            + 測試數據
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Responses Table -->
+                <div class="overflow-x-auto rounded-2xl border border-gray-200 bg-white shadow-sm">
+                    <table class="w-full text-left text-xs sm:text-sm">
+                        <thead class="bg-gray-100 text-gray-700 font-bold border-b border-gray-200">
+                            <tr>
+                                <th class="p-3">賓客姓名</th>
+                                <th class="p-3">身分關係</th>
+                                <th class="p-3">出席狀態</th>
+                                <th class="p-3 text-center">大人</th>
+                                <th class="p-3 text-center">小孩</th>
+                                <th class="p-3 text-center">素食</th>
+                                <th class="p-3 text-center">嬰兒椅</th>
+                                <th class="p-3">聯絡電話</th>
+                                <th class="p-3">祝福語 / 備註</th>
+                                <th class="p-3 text-center">操作</th>
+                            </tr>
+                        </thead>
+                        <tbody id="rsvpTableBody" class="divide-y divide-gray-100">
+                            <!-- Table rows injected dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="fixed bottom-6 right-6 z-50 bg-gray-900 text-white px-5 py-3 rounded-2xl shadow-2xl text-xs sm:text-sm flex items-center gap-2 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <i id="toastIcon" class="fa-solid fa-circle-check text-emerald-400 text-base"></i>
+        <span id="toastMsg">通知訊息</span>
+    </div>
+
+    <!-- RSVP Success Modal -->
+    <div id="successModal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl p-8 max-w-md w-full text-center shadow-2xl border gold-border animate-bounce-short">
+            <div class="w-16 h-16 bg-rose-50 text-rosewood rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-darkwarm mb-2">感謝您的出席回覆！</h3>
+            <p class="text-sm text-gray-600 mb-6" id="successModalText">您的資料已順利送出，我們期待於婚禮現場與您共享喜悅！</p>
+            <div class="flex flex-col gap-2">
+                <button onclick="addToCalendar()" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-3 rounded-xl text-sm transition">
+                    <i class="fa-regular fa-calendar-plus mr-1"></i>將婚禮日期加入 Google 行事曆
+                </button>
+                <button onclick="closeSuccessModal()" class="bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-2.5 rounded-xl text-sm transition">
+                    關閉視窗
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Storage Key
+        const STORAGE_KEY = 'wedding_rsvps_data_v1';
+
+        // Initial Sample Data if empty
+        const initialSamples = [
+            { id: '1', name: '陳大文', side: '新郎親友', attending: '出席', adult: 2, child: 1, veg: 0, babyChair: 1, phone: '+852 9876 5432', email: 'chan@example.com', dietaryNote: '', blessing: '祝 Sophia & Kaiho 新婚快樂，永結同心！', timestamp: new Date().toISOString() },
+            { id: '2', name: '李美麗', side: '新娘親友', attending: '出席', adult: 1, child: 0, veg: 1, babyChair: 0, phone: '+852 9123 8888', email: '', dietaryNote: '全素食', blessing: '百年好合，早生貴子！', timestamp: new Date().toISOString() },
+            { id: '3', name: '黃醫生', side: '長輩公司/貴賓', attending: '尚不確定', adult: 1, child: 0, veg: 0, babyChair: 0, phone: '+852 6543 2100', email: 'drwong@example.com', dietaryNote: '', blessing: '恭喜新婚之喜！', timestamp: new Date().toISOString() }
+        ];
+
+        // Global State
+        let rsvpList = [];
+        let isAdminAuthenticated = false;
+
+        // Initialize App on load
+        window.onload = function() {
+            loadRsvps();
+            startCountdown();
+            toggleAttendeeCounts();
+        };
+
+        // Load data from LocalStorage
+        function loadRsvps() {
+            const raw = localStorage.getItem(STORAGE_KEY);
+            if (!raw) {
+                rsvpList = [...initialSamples];
+                saveRsvps();
+            } else {
+                try {
+                    rsvpList = JSON.parse(raw);
+                } catch(e) {
+                    rsvpList = [...initialSamples];
+                }
+            }
+        }
+
+        function saveRsvps() {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(rsvpList));
+        }
+
+        // Countdown Timer Logic
+        function startCountdown() {
+            const weddingDate = new Date("2027-02-20T16:30:00").getTime();
+            
+            function update() {
+                const now = new Date().getTime();
+                const distance = weddingDate - now;
+
+                if (distance < 0) {
+                    document.getElementById('count-days').innerText = '00';
+                    document.getElementById('count-hours').innerText = '00';
+                    document.getElementById('count-mins').innerText = '00';
+                    document.getElementById('count-secs').innerText = '00';
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const mins = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const secs = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById('count-days').innerText = String(days).padStart(2, '0');
+                document.getElementById('count-hours').innerText = String(hours).padStart(2, '0');
+                document.getElementById('count-mins').innerText = String(mins).padStart(2, '0');
+                document.getElementById('count-secs').innerText = String(secs).padStart(2, '0');
+            }
+            update();
+            setInterval(update, 1000);
+        }
+
+        // Toggle attendee counts fields based on attending status
+        function toggleAttendeeCounts() {
+            const status = document.getElementById('attending').value;
+            const container = document.getElementById('attendingDetails');
+            if (status === '出席') {
+                container.style.display = 'block';
+            } else {
+                container.style.display = 'none';
+            }
+        }
+
+        // FAQ Toggle logic
+        function toggleFaq(index) {
+            const ans = document.getElementById(`faq-ans-${index}`);
+            const icon = document.getElementById(`faq-icon-${index}`);
+            if (ans.classList.contains('hidden')) {
+                ans.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                ans.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Handle RSVP Form Submission
+        function handleRsvpSubmit(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('guestName').value.trim();
+            const side = document.getElementById('guestSide').value;
+            const attending = document.getElementById('attending').value;
+            const adult = attending === '出席' ? parseInt(document.getElementById('adultCount').value) || 1 : 0;
+            const child = attending === '出席' ? parseInt(document.getElementById('childCount').value) || 0 : 0;
+            const babyChair = attending === '出席' ? parseInt(document.getElementById('babyChair').value) || 0 : 0;
+            const veg = attending === '出席' ? parseInt(document.getElementById('vegCount').value) || 0 : 0;
+            const dietaryNote = document.getElementById('dietaryNote').value.trim();
+            const phone = document.getElementById('contactPhone').value.trim();
+            const email = document.getElementById('contactEmail').value.trim();
+            const blessing = document.getElementById('blessingMsg').value.trim();
+
+            const newEntry = {
+                id: Date.now().toString(),
+                name,
+                side,
+                attending,
+                adult,
+                child,
+                veg,
+                babyChair,
+                phone,
+                email,
+                dietaryNote,
+                blessing,
+                timestamp: new Date().toISOString()
+            };
+
+            rsvpList.unshift(newEntry);
+            saveRsvps();
+
+            // Reset Form
+            document.getElementById('rsvpForm').reset();
+            toggleAttendeeCounts();
+
+            // Show Success Modal
+            const modalText = attending === '出席' 
+                ? `感謝 ${name} 的回覆！已成功記錄 ${adult} 位大人，期待 2027/02/20 婚禮與您相見！`
+                : `感謝 ${name} 的回覆與祝福！雖然本次無法親臨現場，您的祝褔我們收到了！`;
+            
+            document.getElementById('successModalText').innerText = modalText;
+            document.getElementById('successModal').classList.remove('hidden');
+
+            showToast("出席回覆已成功送出！");
+        }
+
+        function closeSuccessModal() {
+            document.getElementById('successModal').classList.add('hidden');
+        }
+
+        // Google Calendar Generator
+        function addToCalendar() {
+            const title = encodeURIComponent("Sophia & Kaiho 婚禮喜宴");
+            const details = encodeURIComponent("誠摯邀請您參與 Sophia & Kaiho 的婚禮與自助餐午宴！\n10:00 簽到迎賓 | 11:00 戶外草地證婚 | 12:30 自助餐午宴");
+            const location = encodeURIComponent("The White Barn HK (香港錦田水尾村 351 號)");
+            const dates = "20270220T020000Z/20270220T070000Z"; // 10:00 AM - 3:00 PM HK time (UTC 02:00-07:00)
+            const googleUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${dates}&details=${details}&location=${location}`;
+            window.open(googleUrl, '_blank');
+        }
+
+        // WhatsApp Share Link Generator
+        function shareOnWhatsApp() {
+            const currentUrl = window.location.href;
+            const message = `親愛的聚會親友您好！Sophia & Kaiho 將於 2027 年 2 月 20 日（星期六）舉行婚禮，誠摯邀請您出席我們的戶外草地證婚與自助餐午宴！\n\n時間：上午 10:00 簽到迎賓 | 11:00 證婚 | 12:30 午宴\n地點：The White Barn HK (香港錦田水尾村 351 號)\n\n請透過下方連結查看詳情並填寫出席回覆 (RSVP)：\n${currentUrl}`;
+            const waUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
+            window.open(waUrl, '_blank');
+        }
+
+        // Admin Auth & Modal controls
+        function openAdminModal() {
+            document.getElementById('adminModal').classList.remove('hidden');
+            if (isAdminAuthenticated) {
+                showAdminDashboard();
+            } else {
+                document.getElementById('adminAuthView').classList.remove('hidden');
+                document.getElementById('adminDashboardView').classList.add('hidden');
+            }
+        }
+
+        function closeAdminModal() {
+            document.getElementById('adminModal').classList.add('hidden');
+        }
+
+        function verifyPin() {
+            const pin = document.getElementById('pinInput').value;
+            if (pin === '160421') {
+                isAdminAuthenticated = true;
+                document.getElementById('pinError').classList.add('hidden');
+                showAdminDashboard();
+                showToast("解鎖成功！歡迎登入新人後台");
+            } else {
+                document.getElementById('pinError').classList.remove('hidden');
+            }
+        }
+
+        function showAdminDashboard() {
+            document.getElementById('adminAuthView').classList.add('hidden');
+            document.getElementById('adminDashboardView').classList.remove('hidden');
+            renderAdminTable();
+        }
+
+        function renderAdminTable() {
+            loadRsvps();
+
+            // Calculate Metrics
+            let totalResponses = rsvpList.length;
+            let totalAttending = 0;
+            let totalAdults = 0;
+            let totalChildren = 0;
+            let totalVeg = 0;
+            let totalBabyChairs = 0;
+
+            rsvpList.forEach(item => {
+                if (item.attending === '出席') {
+                    totalAttending += (item.adult + item.child);
+                    totalAdults += item.adult;
+                    totalChildren += item.child;
+                    totalVeg += item.veg;
+                    totalBabyChairs += item.babyChair;
+                }
+            });
+
+            document.getElementById('statTotalResponses').innerText = totalResponses;
+            document.getElementById('statTotalAttending').innerText = totalAttending;
+            document.getElementById('statAdultChildBreakdown').innerText = `大人 ${totalAdults} | 小孩 ${totalChildren}`;
+            document.getElementById('statVegMeals').innerText = totalVeg;
+            document.getElementById('statBabyChairs').innerText = totalBabyChairs;
+
+            // Filter Table
+            const search = document.getElementById('searchInput').value.toLowerCase();
+            const filterStatus = document.getElementById('filterStatus').value;
+            const filterSide = document.getElementById('filterSide').value;
+
+            const tbody = document.getElementById('rsvpTableBody');
+            tbody.innerHTML = '';
+
+            const filtered = rsvpList.filter(item => {
+                const matchSearch = item.name.toLowerCase().includes(search) || item.phone.includes(search);
+                const matchStatus = filterStatus === 'ALL' || item.attending === filterStatus;
+                const matchSide = filterSide === 'ALL' || item.side === filterSide;
+                return matchSearch && matchStatus && matchSide;
+            });
+
+            if (filtered.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="10" class="p-8 text-center text-gray-400">目前尚無符合條件的回覆紀錄</td></tr>`;
+                return;
+            }
+
+            filtered.forEach(item => {
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-rose-50/40 transition';
+
+                const statusBadge = item.attending === '出席'
+                    ? `<span class="bg-emerald-100 text-emerald-800 text-xs px-2.5 py-1 rounded-full font-semibold">🎉 出席</span>`
+                    : item.attending === '不便出席'
+                    ? `<span class="bg-gray-100 text-gray-600 text-xs px-2.5 py-1 rounded-full">不便出席</span>`
+                    : `<span class="bg-amber-100 text-amber-800 text-xs px-2.5 py-1 rounded-full">尚不確定</span>`;
+
+                tr.innerHTML = `
+                    <td class="p-3 font-bold text-darkwarm">${escapeHtml(item.name)}</td>
+                    <td class="p-3 text-xs text-gray-600">${escapeHtml(item.side)}</td>
+                    <td class="p-3">${statusBadge}</td>
+                    <td class="p-3 text-center font-semibold">${item.attending === '出席' ? item.adult : '-'}</td>
+                    <td class="p-3 text-center text-gray-600">${item.attending === '出席' ? item.child : '-'}</td>
+                    <td class="p-3 text-center ${item.veg > 0 ? 'text-emerald-700 font-bold' : 'text-gray-400'}">${item.veg || '-'}</td>
+                    <td class="p-3 text-center ${item.babyChair > 0 ? 'text-blue-700 font-bold' : 'text-gray-400'}">${item.babyChair || '-'}</td>
+                    <td class="p-3 font-mono text-xs">${escapeHtml(item.phone)}</td>
+                    <td class="p-3 text-xs text-gray-600 max-w-xs truncate" title="${escapeHtml(item.blessing || '')}">${escapeHtml(item.blessing || '無')}</td>
+                    <td class="p-3 text-center">
+                        <button onclick="deleteRsvp('${item.id}')" class="p-1.5 text-red-500 hover:text-red-700 hover:bg-red-50 rounded transition" title="刪除單筆紀錄">
+                            <i class="fa-solid fa-trash"></i>
+                        </button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        function exportToCSV() {
+            if (rsvpList.length === 0) {
+                showToast("無可導出的數據紀錄", "error");
+                return;
+            }
+
+            const headers = ["姓名", "身分關係", "出席狀態", "大人人數", "小孩人數", "素食需求數", "嬰兒座椅數", "聯絡電話", "電郵信箱", "飲食備註", "祝福語句", "填寫時間"];
+            
+            const rows = rsvpList.map(item => [
+                `"${item.name.replace(/"/g, '""')}"`,
+                `"${item.side.replace(/"/g, '""')}"`,
+                `"${item.attending}"`,
+                item.adult || 0,
+                item.child || 0,
+                item.veg || 0,
+                item.babyChair || 0,
+                `"${item.phone}"`,
+                `"${(item.email || '').replace(/"/g, '""')}"`,
+                `"${(item.dietaryNote || '').replace(/"/g, '""')}"`,
+                `"${(item.blessing || '').replace(/"/g, '""')}"`,
+                `"${new Date(item.timestamp).toLocaleString()}"`
+            ]);
+
+            let csvContent = headers.join(",") + "\n" + rows.map(e => e.join(",")).join("\n");
+
+            // UTF-8 BOM (\uFEFF) ensures Chinese characters display correctly in Excel!
+            const blob = new Blob(["\uFEFF" + csvContent], { type: "text/csv;charset=utf-8;" });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement("a");
+            link.setAttribute("href", url);
+            link.setAttribute("download", `Sophia_Kaiho_Wedding_RSVP_${new Date().toISOString().slice(0,10)}.csv`);
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+
+            showToast("Excel / CSV 檔案已順利下載！");
+        }
+
+        function deleteRsvp(id) {
+            rsvpList = rsvpList.filter(item => item.id !== id);
+            saveRsvps();
+            renderAdminTable();
+            showToast("已刪除該筆資料");
+        }
+
+        function addDummyRsvp() {
+            const names = ['王大明', '周芷若', '趙敏', '張無忌'];
+            const randomName = names[Math.floor(Math.random() * names.length)] + Math.floor(Math.random() * 90 + 10);
+            
+            const dummy = {
+                id: Date.now().toString(),
+                name: randomName,
+                side: '共同好友',
+                attending: '出席',
+                adult: Math.floor(Math.random() * 2) + 1,
+                child: Math.floor(Math.random() * 2),
+                veg: Math.floor(Math.random() * 2),
+                babyChair: Math.floor(Math.random() * 2),
+                phone: '+852 9000 ' + Math.floor(Math.random() * 8999 + 1000),
+                email: 'guest@example.com',
+                dietaryNote: '無特別要求',
+                blessing: '祝喜結連理，新婚快樂！',
+                timestamp: new Date().toISOString()
+            };
+
+            rsvpList.unshift(dummy);
+            saveRsvps();
+            renderAdminTable();
+            showToast("已成功加入模擬測試數據");
+        }
+
+        function showToast(msg, type = "success") {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toastMsg');
+            const toastIcon = document.getElementById('toastIcon');
+
+            toastMsg.innerText = msg;
+            if (type === "error") {
+                toastIcon.className = "fa-solid fa-triangle-exclamation text-red-400 text-base";
+            } else {
+                toastIcon.className = "fa-solid fa-circle-check text-emerald-400 text-base";
+            }
+
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        function escapeHtml(str) {
+            if (!str) return '';
+            return str.replace(/[&<>"']/g, function(m) {
+                return {
+                    '&': '&amp;',
+                    '<': '&lt;',
+                    '>': '&gt;',
+                    '"': '&quot;',
+                    "'": '&#039;'
+                }[m];
+            });
+        }
+    </script>
 </body>
 </html>
