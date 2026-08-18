@@ -736,7 +736,7 @@
         }
 
 // 在 <script> 標籤頂部加入您的 Google Web App URL
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/library/d/18W5NehCRhXf5p9-H7WJFYKNayCyyoUkRDEbssHUo0r6T4o4G9XkUnzAc/2";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzrIXPcDPpXhRifJAgUYo_lfgX38H0qyzsIK3E7Jcc7wluBARI3akygp9uibSNdPIWp/exec";
 
 function handleRsvpSubmit(event) {
     event.preventDefault();
@@ -756,7 +756,7 @@ function handleRsvpSubmit(event) {
     const payload = { name, side, attending, adult, child, babyChair, veg, dietaryNote, phone, email, blessing };
 
     // 送出至 Google Sheets
-    if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL !== "https://script.google.com/macros/library/d/18W5NehCRhXf5p9-H7WJFYKNayCyyoUkRDEbssHUo0r6T4o4G9XkUnzAc/2") {
+    if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL !== "https://script.google.com/macros/s/AKfycbzrIXPcDPpXhRifJAgUYo_lfgX38H0qyzsIK3E7Jcc7wluBARI3akygp9uibSNdPIWp/exec") {
         fetch(GOOGLE_SCRIPT_URL, {
             method: 'POST',
             mode: 'no-cors',
