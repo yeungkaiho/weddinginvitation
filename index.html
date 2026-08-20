@@ -736,7 +736,7 @@
         }
 
         // Handle RSVP Form Submission
-    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzrIXPcDPpXhRifJAgUYo_lfgX38H0qyzsIK3E7Jcc7wluBARI3akygp9uibSNdPIWp/exec";
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbw3BPem4bULBUQhJYBe_8X7LiGgcuz9B-NXHSJpnGaonVGxKKBd2SD-ahZ94v10VQZ6/exec";
 
 function handleRsvpSubmit(event) {
     event.preventDefault();
@@ -756,7 +756,7 @@ function handleRsvpSubmit(event) {
     const payload = { name, side, attending, adult, child, babyChair, veg, dietaryNote, phone, email, blessing };
 
     // 送出至 Google Sheets
-    if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL !== "https://script.google.com/macros/s/AKfycbzrIXPcDPpXhRifJAgUYo_lfgX38H0qyzsIK3E7Jcc7wluBARI3akygp9uibSNdPIWp/exec") {
+    if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL !== "https://script.google.com/macros/s/AKfycbw3BPem4bULBUQhJYBe_8X7LiGgcuz9B-NXHSJpnGaonVGxKKBd2SD-ahZ94v10VQZ6/exec") {
         fetch(GOOGLE_SCRIPT_URL, {
             method: 'POST',
             mode: 'no-cors',
