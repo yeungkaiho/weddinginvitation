@@ -642,7 +642,7 @@
 
     <script>
         // Storage Key
-        const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzrIXPcDPpXhRifJAgUYo_lfgX38H0qyzsIK3E7Jcc7wluBARI3akygp9uibSNdPIWp/exec";
+        const STORAGE_KEY = 'wedding_rsvps_data_v1';
 
         // Initial Sample Data if empty
         const initialSamples = [
@@ -735,8 +735,8 @@
             }
         }
 
-// 在 <script> 標籤頂部加入您的 Google Web App URL
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzrIXPcDPpXhRifJAgUYo_lfgX38H0qyzsIK3E7Jcc7wluBARI3akygp9uibSNdPIWp/exec";
+        // Handle RSVP Form Submission
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzrIXPcDPpXhRifJAgUYo_lfgX38H0qyzsIK3E7Jcc7wluBARI3akygp9uibSNdPIWp/exec";
 
 function handleRsvpSubmit(event) {
     event.preventDefault();
